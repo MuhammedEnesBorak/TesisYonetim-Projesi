@@ -13,7 +13,6 @@ namespace HaliSahaApi.Models
 
         public int GonderenId { get; set; }
 
-        // DÜZELTME: Veritabanındaki ismin aynısı olmalı
         public string Mesaj { get; set; }
 
         public DateTime Tarih { get; set; }

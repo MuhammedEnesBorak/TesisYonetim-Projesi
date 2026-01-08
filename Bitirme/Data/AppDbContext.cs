@@ -9,9 +9,7 @@ namespace HaliSahaApi.Data
         {
         }
 
-        // =========================================================
-        // 1. VERİTABANI TABLOLARI (DbSet)
-        // =========================================================
+        // 1. VERİTABANI TABLOLARI
 
         public DbSet<Kullanıcılar> Kullanıcılar { get; set; }
         public DbSet<Sahalar> Sahalar { get; set; }
@@ -20,24 +18,21 @@ namespace HaliSahaApi.Data
         public DbSet<Puanlama> Puanlamalar { get; set; }
         public DbSet<Davet> Davetler { get; set; }
 
-        // Grup (Maç) Sohbeti
+        // Grup Sohbeti
         public DbSet<MacMesaji> MacMesajlari { get; set; }
 
-        // Birebir Mesajlaşma (DM)
+        // Birebir Mesajlaşma
         public DbSet<Mesaj> Mesajlar { get; set; }
 
-        // *** EKLENEN KISIM: TAKİP SİSTEMİ ***
+        // TAKİP SİSTEMİ
         public DbSet<Takip> Takipler { get; set; }
 
-
-        // =========================================================
         // 2. İLİŞKİ VE TABLO AYARLARI
-        // =========================================================
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
 
-            // --- A. Tablo İsim Eşleştirmeleri ---
+            // Tablo İsim Eşleştirmeleri
             modelBuilder.Entity<MacOyuncusu>().ToTable("MacOyuncusu");
             modelBuilder.Entity<Puanlama>().ToTable("Puanlama");
             modelBuilder.Entity<Davet>().ToTable("Davetler");
@@ -49,9 +44,7 @@ namespace HaliSahaApi.Data
             // Takip tablosu
             modelBuilder.Entity<Takip>().ToTable("Takipler");
 
-            // ---------------------------------------------------------
-
-            // --- B. Saha & Rezervasyon İlişkileri ---
+            // Saha & Rezervasyon İlişkileri
             modelBuilder.Entity<Sahalar>()
                 .HasOne(s => s.Kullanıcı)
                 .WithMany(k => k.Sahalar)
@@ -70,14 +63,14 @@ namespace HaliSahaApi.Data
                 .HasForeignKey(r => r.saha_id)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // --- C. Maç Kadrosu İlişkisi ---
+            // Maç Kadrosu İlişkisi
             modelBuilder.Entity<MacOyuncusu>()
                 .HasOne(mo => mo.Rezervasyon)
                 .WithMany(r => r.MacOyunculari)
                 .HasForeignKey(mo => mo.RezervasyonId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // --- D. Puanlama İlişkileri ---
+            // Puanlama İlişkileri
             modelBuilder.Entity<Puanlama>()
                 .HasOne(p => p.OyVeren)
                 .WithMany()
@@ -90,7 +83,7 @@ namespace HaliSahaApi.Data
                 .HasForeignKey(p => p.OyAlanId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // --- E. Davet Sistemi İlişkileri ---
+            // Davet Sistemi İlişkileri
             modelBuilder.Entity<Davet>()
                 .HasOne(d => d.Gonderen)
                 .WithMany()
@@ -103,7 +96,7 @@ namespace HaliSahaApi.Data
                 .HasForeignKey(d => d.AliciId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // --- F. Birebir Mesajlaşma (DM) İlişkileri ---
+            // Birebir Mesajlaşma (DM) İlişkileri
             modelBuilder.Entity<Mesaj>()
                 .HasOne(m => m.Gonderen)
                 .WithMany()
@@ -116,7 +109,7 @@ namespace HaliSahaApi.Data
                 .HasForeignKey(m => m.AliciId)
                 .OnDelete(DeleteBehavior.Restrict);
 
-            // --- G. Takip Sistemi İlişkileri ---
+            // Takip Sistemi İlişkileri
             modelBuilder.Entity<Takip>()
                 .HasOne(t => t.TakipEden)
                 .WithMany()

@@ -8,14 +8,14 @@ namespace HaliSahaApi.Models
         [Key]
         public int Id { get; set; }
 
-        public int RezervasyonId { get; set; } // Hangi maç?
+        public int RezervasyonId { get; set; } 
 
-        public int OyVerenId { get; set; } // Kim verdi?
+        public int OyVerenId { get; set; } 
 
-        public int OyAlanId { get; set; } // Kime verdi?
+        public int OyAlanId { get; set; } 
 
         [Range(1, 10)]
-        public int Puan { get; set; } // 1-10 arası
+        public int Puan { get; set; } 
 
         public string? Yorum { get; set; }
 

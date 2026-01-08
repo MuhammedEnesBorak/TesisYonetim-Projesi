@@ -1,9 +1,7 @@
 ﻿namespace HaliSahaApi.Models
 {
-    // Sadece güncellenecek alanları içeren DTO
     public class SahaUpdateDto
     {
-        // ID ve Kullanıcı ID'si DTO'da olmaz, URL'den ve güvenlikten gelir.
         public string saha_adi { get; set; }
         public string? konum { get; set; }
         public string adres { get; set; }

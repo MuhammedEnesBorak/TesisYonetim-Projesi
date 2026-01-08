@@ -1,6 +1,6 @@
 ﻿namespace HaliSahaApi.Models
 {
-    // Özel Mesaj Gönderme Paketi
+    // Özel Mesaj Gönderme
     public class OzelMesajGonderDto
     {
         public int GonderenId { get; set; }
@@ -8,7 +8,7 @@
         public string Icerik { get; set; }
     }
 
-    // Özel Mesaj Listeleme Paketi
+    // Özel Mesaj Listeleme
     public class OzelMesajListeDto
     {
         public int Id { get; set; }
@@ -18,14 +18,13 @@
         public bool BenimMesajimMi { get; set; }
     }
 
-    // Sohbet Kişileri Listesi Paketi (Fotoğraf Eklendi)
+    // Sohbet Kişileri Listesi
     public class SohbetKisiDto
     {
         public int KullaniciId { get; set; }
         public string AdSoyad { get; set; }
         public string Rol { get; set; }
 
-        // BU SATIR EKLENDİ:
         public string? ProfilResmi { get; set; }
     }
 }

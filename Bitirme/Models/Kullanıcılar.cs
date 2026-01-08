@@ -20,11 +20,9 @@ namespace HaliSahaApi.Models
         public string? yan_mevki { get; set; }
         public int? yetenek_puani { get; set; }
 
-        // İstatistikler (HATA VEREN KISIM BURASIYDI - EKLENDİ)
+        // İstatistikler
         public double? OrtalamaPuan { get; set; }
         public int? OySayisi { get; set; }
-
-        // Profil Resmi
         public string? profil_resmi { get; set; }
 
         // İlişkiler

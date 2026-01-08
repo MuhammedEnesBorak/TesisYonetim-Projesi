@@ -13,7 +13,7 @@ namespace HaliSahaApi.Models
         public int GonderenId { get; set; }    // Kim çağırdı? (Maç Sahibi)
         public int AliciId { get; set; }       // Kime gitti?
 
-        public string Durum { get; set; } = "Bekliyor"; // "Bekliyor", "Kabul", "Red"
+        public string Durum { get; set; } = "Bekliyor"; 
 
         public DateTime GonderimTarihi { get; set; } = DateTime.Now;
 

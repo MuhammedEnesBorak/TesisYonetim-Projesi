@@ -11,9 +11,8 @@ namespace HaliSahaApi.Models
         public int RezervasyonId { get; set; }
         public int KullaniciId { get; set; }
 
-        // *** YENİ EKLENEN ALAN ***
-        [StringLength(1)] // Sadece "A" veya "B"
-        public string Takim { get; set; } = "A"; // Varsayılan A olsun
+        [StringLength(1)] 
+        public string Takim { get; set; } = "A";
 
         // İlişkiler
         [ForeignKey("RezervasyonId")]

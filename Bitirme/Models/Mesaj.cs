@@ -4,11 +4,11 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace HaliSahaApi.Models
 {
-    [Table("Mesajlar")] // Veritabanındaki tablo adı
+    [Table("Mesajlar")] 
     public class Mesaj
     {
         [Key]
-        [Column("mesaj_id")] // Veritabanındaki sütun adı
+        [Column("mesaj_id")] 
         public int Id { get; set; }
 
         [Column("gonderen_id")]
@@ -21,7 +21,7 @@ namespace HaliSahaApi.Models
         public string Icerik { get; set; }
 
         [Column("tarih")]
-        public DateTime? Tarih { get; set; } = DateTime.Now; // Görselde 'Allow Null' görünüyor, o yüzden nullable (?) yaptım
+        public DateTime? Tarih { get; set; } = DateTime.Now; 
 
         // İlişkiler
         [ForeignKey("GonderenId")]

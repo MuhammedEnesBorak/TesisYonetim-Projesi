@@ -2,7 +2,7 @@
 
 namespace HaliSahaApi.Models
 {
-    // 1. Mesaj Gönderirken Kullanılacak Paket
+    // Mesaj Gönderirken Kullanılacak Paket
     public class MesajGonderDto
     {
         public int RezervasyonId { get; set; }
@@ -10,7 +10,7 @@ namespace HaliSahaApi.Models
         public string Mesaj { get; set; }
     }
 
-    // 2. Mesajları Listelerken Kullanılacak Paket
+    // Mesajları Listelerken Kullanılacak Paket
     public class MesajListeDto
     {
         public int Id { get; set; }
@@ -19,7 +19,6 @@ namespace HaliSahaApi.Models
         public string TarihSaat { get; set; }
         public bool BenimMesajimMi { get; set; }
 
-        // YENİ EKLENEN
         public string? ProfilResmi { get; set; }
     }
 }

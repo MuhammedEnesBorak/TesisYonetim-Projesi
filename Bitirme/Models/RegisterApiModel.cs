@@ -14,7 +14,6 @@ namespace HaliSahaApi.Models
         [Required(ErrorMessage = "Şifre alanı zorunludur.")]
         public string Sifre { get; set; }
 
-        // *** GÜNCELLEME: '?' kaldırıldı ve [Required] eklendi ***
         [Required(ErrorMessage = "Telefon alanı zorunludur.")]
         public string Telefon { get; set; }
     }

@@ -8,9 +8,8 @@
         public string? telefon { get; set; }
         public string? sifre { get; set; }
 
-        public string? mevki { get; set; } // Ana Mevki
+        public string? mevki { get; set; } 
 
-        // *** YENİ EKLENEN ***
-        public string? yan_mevki { get; set; } // Yan Mevki
+        public string? yan_mevki { get; set; } 
     }
 }

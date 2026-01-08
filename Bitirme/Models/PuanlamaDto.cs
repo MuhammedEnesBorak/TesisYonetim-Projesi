@@ -3,9 +3,9 @@
     public class PuanlamaDto
     {
         public int RezervasyonId { get; set; }
-        public int OyVerenId { get; set; } // Puanı veren kişi
-        public int OyAlanId { get; set; }  // Puanı alan kişi
-        public int Puan { get; set; }      // 1-10 arası
+        public int OyVerenId { get; set; } 
+        public int OyAlanId { get; set; }  
+        public int Puan { get; set; }  
         public string? Yorum { get; set; }
     }
 }

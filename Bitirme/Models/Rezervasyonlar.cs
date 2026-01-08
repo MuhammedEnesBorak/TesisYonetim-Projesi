@@ -22,19 +22,13 @@ namespace HaliSahaApi.Models
         public TimeSpan bitis_saat { get; set; }
         public string durum { get; set; } = string.Empty;
 
-        // Misafir alanları
         public string? misafir_adı { get; set; }
         public string? misafir_telefon { get; set; }
 
-        // *** DÜZELTME: [JsonIgnore] BURADAN KALDIRILDI! ***
-        // Artık API bu bilgileri gönderecek.
         public virtual Kullanıcılar? Kullanıcı { get; set; }
 
-        // *** DÜZELTME: [JsonIgnore] BURADAN KALDIRILDI! ***
-        // Artık saha adını görebileceğiz.
         public virtual Sahalar? Saha { get; set; }
 
-        // Liste üzerinde JsonIgnore kalmalı (Döngüyü önlemek için)
         [JsonIgnore]
         public virtual ICollection<MacOyuncusu> MacOyunculari { get; set; } = new List<MacOyuncusu>();
     }

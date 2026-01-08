@@ -5,17 +5,17 @@
     {
         public int RezervasyonId { get; set; }
         public int GonderenId { get; set; }
-        public string AliciEmail { get; set; } // ID yerine E-posta ile davet atıyoruz
+        public string AliciEmail { get; set; } 
     }
 
-    // Davet Cevaplarken (Kabul/Red) Kullanılacak Model
+    // Davet Cevaplarken Kullanılacak Model
     public class DavetCevapDto
     {
         public int DavetId { get; set; }
-        public string Cevap { get; set; } // "Kabul" veya "Red"
+        public string Cevap { get; set; } 
     }
 
-    // Listelerken Kullanılacak Model (Ekran Çıktısı)
+    // Listelerken Kullanılacak Model
     public class DavetListesiDto
     {
         public int DavetId { get; set; }

@@ -24,16 +24,12 @@ namespace HaliSahaApi.Models
 
         public int kapasite { get; set; }
 
-        // Eğer veri gelmezse veritabanına otomatik olarak boş string ("") gönderir, NULL göndermez.
-        public string? aciklama { get; set; } // Soru işareti (?) varsa OPSİYONEL demektir.
+        public string? aciklama { get; set; } 
 
-        // *** İLİŞKİLER ***
-
-        // *** DÜZELTME: [JsonIgnore] BURADAN SİLİNDİ ***
-        // Artık API, "Bu sahanın sahibi kim?" sorusunun cevabını (Ahmet, Mehmet vb.) gönderecek.
+        // İLİŞKİLER
         public virtual Kullanıcılar? Kullanıcı { get; set; }
 
-        [JsonIgnore] // Rezervasyon listesi hala gizli kalsın (Döngü olmasın diye)
+        [JsonIgnore]
         public virtual ICollection<Rezervasyonlar> Rezervasyonlar { get; set; } = new List<Rezervasyonlar>();
     }
 }
