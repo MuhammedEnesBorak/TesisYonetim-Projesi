@@ -1,0 +1,135 @@
+﻿@model HaliSahaMVC.Models.ManuelRezervasyonViewModel
+
+@{
+    ViewData["Title"] = "Manuel Rezervasyon Ekle";
+}
+
+<div class="content-box">
+    <h1><i class="fas fa-plus-circle"></i> @ViewData["Title"]</h1>
+    <p>
+        Telefondan veya dışarıdan aldığınız rezervasyonları buradan sisteme girebilirsiniz.
+        (Bu rezervasyonlar doğrudan 'Onaylandı' olarak kaydedilecektir).
+    </p>
+    <hr />
+
+    @if (TempData["BasariMesaji"] != null)
+    {
+        <div class="alert alert-success">@TempData["BasariMesaji"]</div>
+    }
+    @if (TempData["HataMesaji"] != null)
+    {
+        <div class="alert alert-danger">@TempData["HataMesaji"]</div>
+    }
+
+    <div class="row">
+        <div class="col-md-8">
+            <form asp-action="ManuelRezervasyonEkle" method="post">
+
+                <div class="mb-3">
+                    <label asp-for="SecilenSahaId" class="form-label">1. Hangi Saha?</label>
+                    <select id="saha_select" asp-for="SecilenSahaId" asp-items="Model.SahalarimListesi" class="form-select">
+                        <option value="">Lütfen sahanızı seçin...</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="SecilenKullaniciId" class="form-label">2. Hangi Müşteri?</label>
+                    <select asp-for="SecilenKullaniciId" asp-items="Model.MusterilerListesi" class="form-select">
+                        <option value="">Lütfen müşteriyi seçin...</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="SecilenTarih" class="form-label">3. Tarih</label>
+                    <input id="tarih_select" asp-for="SecilenTarih" type="date" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="SecilenSaat" class="form-label">4. Başlangıç Saati</label>
+                    <select id="saat_select" asp-for="SecilenSaat" class="form-select" disabled>
+                        <option value="">Lütfen önce Saha ve Tarih seçin...</option>
+                    </select>
+                </div>
+
+                <hr />
+                <button type="submit" class="btn btn-success">Rezervasyonu Kaydet</button>
+                <a asp-action="RezervasyonYonetimi" class="btn btn-secondary">İptal</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // jQuery'nin hazır olduğundan emin ol
+        $(document).ready(function () {
+
+            // "Saha" VEYA "Tarih" dropdown'u değiştiğinde...
+            $("#saha_select, #tarih_select").on("change", function () {
+                // ...dolu saatleri güncelleme fonksiyonunu çağır
+                guncelleDoluSaatler();
+            });
+
+            function guncelleDoluSaatler() {
+                var sahaId = $("#saha_select").val();
+                var tarih = $("#tarih_select").val();
+                var saatSelect = $("#saat_select");
+
+                // Eğer saha veya tarih seçilmemişse, saat listesini temizle/devre dışı bırak
+                if (!sahaId || !tarih) {
+                    saatSelect.html('<option value="">Lütfen önce Saha ve Tarih seçin...</option>');
+                    saatSelect.prop("disabled", true);
+                    return;
+                }
+
+                // Saat listesini "Yükleniyor..." olarak ayarla ve API çağrısı için hazırla
+                saatSelect.html('<option value="">Saatler yükleniyor...</option>');
+                saatSelect.prop("disabled", true);
+
+                // Controller'daki (SahaSahibiController) 'GetDoluSaatlerJson' metoduna AJAX isteği at
+                $.getJSON("/SahaSahibi/GetDoluSaatlerJson", { sahaId: sahaId, tarih: tarih })
+                    .done(function (doluSaatlerListesi) {
+
+                        // API'den gelen dolu saatler (Örn: ["14:00:00", "16:00:00"])
+
+                        saatSelect.html(''); // Listeyi temizle
+                        saatSelect.append('<option value="">Lütfen bir saat seçin...</option>');
+                        saatSelect.prop("disabled", false); // Listeyi aktif et
+
+                        // 9'dan 23'e kadar tüm saat dilimlerini döngüye al
+                        for (let i = 9; i < 24; i++) {
+
+                            // API'nin döndürdüğü formata (TimeSpan) uygun bir string oluştur
+                            // "9:00:00" -> "09:00:00"
+                            var saatStr = i.toString().padStart(2, '0') + ":00:00";
+
+                            var bitisSaatStr = (i + 1).toString().padStart(2, '0') + ":00";
+                            if (i == 23) bitisSaatStr = "00:00"; // 23:00-00:00
+
+                            var optionText = i + ":00 - " + bitisSaatStr;
+
+                            // Bu saat, API'den gelen 'doluSaatlerListesi' içinde var mı?
+                            var doluMu = doluSaatlerListesi.includes(saatStr);
+
+                            if (doluMu) {
+                                // Eğer doluysa, seçeneği 'disabled' (seçilemez) yap
+                                saatSelect.append('<option value="' + saatStr + '" disabled>' + optionText + ' (DOLU)</option>');
+                            } else {
+                                // Değilse, normal (seçilebilir) yap
+                                saatSelect.append('<option value="' + saatStr + '">' + optionText + '</option>');
+                            }
+                        }
+                    })
+                    .fail(function () {
+                        // Hata olursa
+                        saatSelect.html('<option value="">Saatler yüklenemedi!</option>');
+                        saatSelect.prop("disabled", true);
+                    });
+            }
+
+            // Sayfa ilk yüklendiğinde de bu fonksiyonu bir kez çalıştır
+            // (Eğer tarih/saha önceden seçiliyse diye)
+            guncelleDoluSaatler();
+        });
+    </script>
+}

@@ -1,0 +1,71 @@
+﻿@model HaliSahaMVC.Models.Saha
+
+@{
+    ViewData["Title"] = $"{Model.saha_adi} Düzenle";
+}
+
+<div class="content-box">
+    <h1><i class="fas fa-edit"></i> @ViewData["Title"]</h1>
+    <p>Sahanızın bilgilerini buradan güncelleyebilirsiniz.</p>
+    <hr />
+    <div class="row">
+        <div class="col-md-8">
+            <form asp-action="SahaDuzenle" method="post">
+                @Html.AntiForgeryToken()
+
+                @* *** DEĞİŞİKLİK BURADA: Sadece hata varsa göster *** *@
+                @if (!ViewData.ModelState.IsValid)
+                {
+                    <div asp-validation-summary="All" class="alert alert-danger"></div>
+                }
+                @* ************************************************** *@
+
+                <input type="hidden" asp-for="saha_id" />
+                <input type="hidden" asp-for="kullanıcı_id" />
+
+                <div class="mb-3">
+                    <label asp-for="saha_adi" class="form-label">Saha Adı</label>
+                    <input asp-for="saha_adi" class="form-control" />
+                    <span asp-validation-for="saha_adi" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="konum" class="form-label">Konum (Şehir)</label>
+                    <input asp-for="konum" class="form-control" />
+                    <span asp-validation-for="konum" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="adres" class="form-label">Adres</label>
+                    <textarea asp-for="adres" class="form-control" rows="3"></textarea>
+                    <span asp-validation-for="adres" class="text-danger"></span>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="fiyat" class="form-label">Fiyat (₺)</label>
+                        <input asp-for="fiyat" type="number" step="0.01" class="form-control" />
+                        <span asp-validation-for="fiyat" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="kapasite" class="form-label">Kapasite (Kişi)</label>
+                        <input asp-for="kapasite" type="number" class="form-control" />
+                        <span asp-validation-for="kapasite" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="aciklama" class="form-label">Açıklama</label>
+                    <textarea asp-for="aciklama" class="form-control" rows="4"></textarea>
+                    <div class="form-text">Maddeler için noktalı virgül (;) kullanın.</div>
+                    <span asp-validation-for="aciklama" class="text-danger"></span>
+                </div>
+                <hr />
+                <button type="submit" class="btn btn-success">Değişiklikleri Kaydet</button>
+                <a asp-action="Sahalarim" class="btn btn-secondary">İptal</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

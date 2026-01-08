@@ -1,0 +1,928 @@
+[
+  {
+    "ContainingType": "HaliSahaApi.Controllers.BildirimController",
+    "Method": "GetBildirimOzet",
+    "RelativePath": "api/Bildirim/ozet/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.DavetController",
+    "Method": "GetBekleyenDavetler",
+    "RelativePath": "api/Davet/bekleyen/{rezervasyonId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezervasyonId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.DavetController",
+    "Method": "DavetCevapla",
+    "RelativePath": "api/Davet/cevapla",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.DavetCevapDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.DavetController",
+    "Method": "GetGelenDavetler",
+    "RelativePath": "api/Davet/gelen/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.DavetController",
+    "Method": "DavetGonder",
+    "RelativePath": "api/Davet/gonder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.DavetGonderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.DavetController",
+    "Method": "GetBekleyenSayisi",
+    "RelativePath": "api/Davet/sayi/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "GetKullan\u0131c\u0131lar",
+    "RelativePath": "api/Kullan\u0131c\u0131lar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[HaliSahaApi.Models.Kullan\u0131c\u0131lar, HaliSahaApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "PostKullan\u0131c\u0131",
+    "RelativePath": "api/Kullan\u0131c\u0131lar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kullan\u0131c\u0131",
+        "Type": "HaliSahaApi.Models.Kullan\u0131c\u0131lar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Kullan\u0131c\u0131lar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "GetKullan\u0131c\u0131",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Kullan\u0131c\u0131lar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "PutKullan\u0131c\u0131",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "kullan\u0131c\u0131",
+        "Type": "HaliSahaApi.Models.Kullan\u0131c\u0131lar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "Login",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "HaliSahaApi.Controllers.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "GetMacSayisi",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/mac-sayisi/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "GetMusteriler",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/musteriler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[HaliSahaApi.Models.Kullan\u0131c\u0131lar, HaliSahaApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.Kullan\u0131c\u0131larController",
+    "Method": "Register",
+    "RelativePath": "api/Kullan\u0131c\u0131lar/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registerDto",
+        "Type": "HaliSahaApi.Controllers.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.MacOyunculariController",
+    "Method": "OyuncuCikar",
+    "RelativePath": "api/MacOyunculari/cikar",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezervasyonId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "kullaniciId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.MacOyunculariController",
+    "Method": "TakimlariDengele",
+    "RelativePath": "api/MacOyunculari/dengele/{rezervasyonId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezervasyonId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.MacOyunculariController",
+    "Method": "OyuncuEkle",
+    "RelativePath": "api/MacOyunculari/ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Controllers.OyuncuEkleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.MacOyunculariController",
+    "Method": "GetMacKadrosu",
+    "RelativePath": "api/MacOyunculari/liste/{rezervasyonId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezervasyonId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.OzelMesajController",
+    "Method": "KullaniciAra",
+    "RelativePath": "api/OzelMesaj/ara",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "term",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.OzelMesajController",
+    "Method": "GetSohbetGecmisi",
+    "RelativePath": "api/OzelMesaj/gecmis/{userId1}/{userId2}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId1",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "userId2",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.OzelMesajController",
+    "Method": "Gonder",
+    "RelativePath": "api/OzelMesaj/gonder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.OzelMesajGonderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.OzelMesajController",
+    "Method": "GetMesajKutusu",
+    "RelativePath": "api/OzelMesaj/kutusu/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.PuanlamaController",
+    "Method": "PuanVer",
+    "RelativePath": "api/Puanlama",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Controllers.PuanlamaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.PuanlamaController",
+    "Method": "GetVerilenPuanlar",
+    "RelativePath": "api/Puanlama/kontrol/rezervasyon/{rezId}/oyveren/{oyVerenId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "oyVerenId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "PostRezervasyon",
+    "RelativePath": "api/Rezervasyonlar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.RezervasyonCreateModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Rezervasyonlar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetRezervasyon",
+    "RelativePath": "api/Rezervasyonlar/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Rezervasyonlar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "DeleteRezervasyon",
+    "RelativePath": "api/Rezervasyonlar/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "UpdateRezervasyonDurum",
+    "RelativePath": "api/Rezervasyonlar/{id}/durum",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "HaliSahaApi.Controllers.UpdateDurumRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetKullaniciRezervasyonlari",
+    "RelativePath": "api/Rezervasyonlar/kullanici/{kullaniciId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kullaniciId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "PostManuelRezervasyon",
+    "RelativePath": "api/Rezervasyonlar/manuel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.RezervasyonCreateModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Rezervasyonlar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetSahaRezervasyonlariTariheGore",
+    "RelativePath": "api/Rezervasyonlar/saha/{sahaId}/tarih/{tarih}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sahaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "tarih",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetSahaSahibiBugunkuRezervasyonlar",
+    "RelativePath": "api/Rezervasyonlar/sahasahibi/{sahaSahibiId}/bugun",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sahaSahibiId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetSahaSahibiBugunkuIstatistikler",
+    "RelativePath": "api/Rezervasyonlar/sahasahibi/{sahaSahibiId}/bugun/istatistikler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sahaSahibiId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.RezervasyonlarController",
+    "Method": "GetSahaSahibiTumRezervasyonlar",
+    "RelativePath": "api/Rezervasyonlar/sahasahibi/{sahaSahibiId}/tum",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sahaSahibiId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "durum",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sahaId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "tarih",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "GetSahalar",
+    "RelativePath": "api/Sahalar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "konum",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "siralama",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "arama",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "PostSaha",
+    "RelativePath": "api/Sahalar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "saha",
+        "Type": "HaliSahaApi.Models.Sahalar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Sahalar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "GetSaha",
+    "RelativePath": "api/Sahalar/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HaliSahaApi.Models.Sahalar",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "PutSaha",
+    "RelativePath": "api/Sahalar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "HaliSahaApi.Models.SahaUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "DeleteSaha",
+    "RelativePath": "api/Sahalar/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SahalarController",
+    "Method": "GetSahalarBySahip",
+    "RelativePath": "api/Sahalar/sahasahibi/{sahaSahibiId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sahaSahibiId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SohbetController",
+    "Method": "MesajGonder",
+    "RelativePath": "api/Sohbet/gonder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.MesajGonderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.SohbetController",
+    "Method": "GetSohbet",
+    "RelativePath": "api/Sohbet/liste/{rezervasyonId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rezervasyonId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "TakibiBirak",
+    "RelativePath": "api/Takip/birak",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.TakipIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "TakipDurumu",
+    "RelativePath": "api/Takip/durum/{edenId}/{edilenId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "edenId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "edilenId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "TakipEt",
+    "RelativePath": "api/Takip/et",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "HaliSahaApi.Models.TakipIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "GetTakipciSayisi",
+    "RelativePath": "api/Takip/sayi/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "GetTakipEttiklerim",
+    "RelativePath": "api/Takip/takip-ettiklerim/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TakipController",
+    "Method": "GetTakipciler",
+    "RelativePath": "api/Takip/takipciler/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HaliSahaApi.Controllers.TestController",
+    "Method": "Get",
+    "RelativePath": "api/Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

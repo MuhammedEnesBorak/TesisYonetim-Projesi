@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "Bitirme\\HaliSahaApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "HaliSahaMVC\\HaliSahaMVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

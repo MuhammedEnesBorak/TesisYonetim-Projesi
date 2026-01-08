@@ -1,0 +1,181 @@
+﻿@model HaliSahaMVC.Models.Kullanıcı
+
+@{
+    ViewData["Title"] = Model.ad_soyad;
+    // Controller'dan gelen takip bilgisi
+    bool takipEdiyor = ViewBag.TakipEdiyor ?? false;
+}
+
+<div class="container mt-5 mb-5" style="max-width: 800px;">
+
+    <div class="card shadow-lg border-0 overflow-hidden rounded-3">
+
+        <div class="bg-primary position-relative" style="height: 140px; background: linear-gradient(135deg, #0d6efd, #0dcaf0);">
+            <div class="position-absolute top-0 end-0 p-3">
+                <i class="fas fa-user text-white-50 fa-2x"></i>
+            </div>
+        </div>
+
+        <div class="card-body text-center position-relative pt-0">
+            <div class="position-absolute start-50 translate-middle" style="top: 0px;">
+                <div class="bg-white p-1 rounded-circle shadow-sm">
+                    @if (!string.IsNullOrEmpty(Model.profil_resmi))
+                    {
+                        <img src="@Model.profil_resmi" alt="Profil" class="rounded-circle border" style="width: 110px; height: 110px; object-fit: cover;">
+                    }
+                    else
+                    {
+                        <div class="d-flex align-items-center justify-content-center bg-light text-primary rounded-circle fw-bold border"
+                             style="width: 110px; height: 110px; font-size: 3rem;">
+                            @(Model.ad_soyad?.Length > 0 ? Model.ad_soyad.Substring(0, 1).ToUpper() : "?")
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div style="margin-top: 65px;">
+                <h3 class="fw-bold mb-1">@Model.ad_soyad</h3>
+                <p class="text-muted mb-2 small"><i class="far fa-envelope me-1"></i> @Model.email</p>
+
+                <div class="mb-4 d-flex justify-content-center gap-2">
+                    <span class="badge bg-dark text-light fs-6 px-3 py-2 shadow-sm rounded-pill">
+                        <i class="fas fa-futbol"></i> @(Model.mevki ?? "Mevki Yok")
+                    </span>
+                    @if (!string.IsNullOrEmpty(Model.yan_mevki))
+                    {
+                        <span class="badge bg-secondary text-light fs-6 px-3 py-2 shadow-sm rounded-pill">
+                            <i class="fas fa-running"></i> @Model.yan_mevki
+                        </span>
+                    }
+                </div>
+
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <button id="btnTakip" class="btn btn-lg @(takipEdiyor ? "btn-outline-danger" : "btn-primary") px-4 rounded-pill shadow-sm transition-btn"
+                            onclick="takipDegistir(@Model.kullanıcı_id)">
+                        <i class="fas @(takipEdiyor ? "fa-user-minus" : "fa-user-plus") me-2"></i>
+                        <span id="lblTakip">@(takipEdiyor ? "Takibi Bırak" : "Takip Et")</span>
+                    </button>
+
+                    <a asp-controller="Mesaj" asp-action="Index" asp-route-aliciId="@Model.kullanıcı_id"
+                       class="btn btn-lg btn-outline-dark px-4 rounded-pill shadow-sm transition-btn">
+                        <i class="fas fa-comment-dots me-2"></i> Mesaj At
+                    </a>
+                </div>
+            </div>
+
+            <hr class="my-4 text-muted" />
+
+            <div class="row text-center mt-3">
+                <div class="col-3 border-end">
+                    <h4 class="fw-bold mb-0 text-primary">@(Model.yetenek_puani ?? 0)</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Yetenek</small>
+                </div>
+
+                <div class="col-3 border-end">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.HedefMacSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Maçlar</small>
+                </div>
+
+                <div class="col-3 border-end" style="cursor: pointer;" onclick="listeyiAc('takipettiklerim', @Model.kullanıcı_id)">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.HedefTakipEdilenSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Takip Edilen</small>
+                </div>
+
+                <div class="col-3" style="cursor: pointer;" onclick="listeyiAc('takipciler', @Model.kullanıcı_id)">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.HedefTakipciSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Takipçi</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="listeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header border-bottom-0">
+                <h5 class="modal-title fw-bold" id="listeModalBaslik">Liste</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0" id="listeModalBody" style="max-height: 400px; overflow-y: auto;">
+                <div class="text-center p-3">
+                    <div class="spinner-border text-primary" role="status"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .transition-btn {
+        transition: all 0.3s ease;
+    }
+
+        .transition-btn:hover {
+            transform: translateY(-2px);
+        }
+</style>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script>
+        // --- TAKİP LİSTESİ AÇMA ---
+        function listeyiAc(tip, userId) {
+            var modal = new bootstrap.Modal(document.getElementById('listeModal'));
+            var baslik = "";
+            var url = "";
+
+            if (tip === 'takipciler') {
+                baslik = "Takipçiler";
+                url = "/Profil/TakipciListesiGetir?userId=" + userId;
+            } else {
+                baslik = "Takip Edilenler";
+                url = "/Profil/TakipEttiklerimListesiGetir?userId=" + userId;
+            }
+
+            $("#listeModalBaslik").text(baslik);
+            $("#listeModalBody").html('<div class="text-center p-3"><div class="spinner-border text-primary"></div></div>');
+
+            modal.show();
+
+            $("#listeModalBody").load(url, function(response, status, xhr) {
+                if (status == "error") {
+                    $("#listeModalBody").html("<div class='p-3 text-center text-danger'>Liste yüklenirken hata oluştu.</div>");
+                }
+            });
+        }
+
+        // --- TAKİP ET / BIRAK ---
+        var isFollowing = @(takipEdiyor.ToString().ToLower());
+
+        function takipDegistir(hedefId) {
+            var yeniDurum = !isFollowing;
+            var btn = document.getElementById("btnTakip");
+            var eskiHtml = btn.innerHTML;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>';
+
+            $.post('/Profil/TakipIslemi', { hedefId: hedefId, takipEt: yeniDurum }, function(res) {
+                if(res.basarili) {
+                    isFollowing = yeniDurum;
+                    if(isFollowing) {
+                        btn.className = "btn btn-lg btn-outline-danger px-4 rounded-pill shadow-sm transition-btn";
+                        btn.innerHTML = '<i class="fas fa-user-minus me-2"></i><span id="lblTakip">Takibi Bırak</span>';
+                    } else {
+                        btn.className = "btn btn-lg btn-primary px-4 rounded-pill shadow-sm transition-btn";
+                        btn.innerHTML = '<i class="fas fa-user-plus me-2"></i><span id="lblTakip">Takip Et</span>';
+                    }
+                } else {
+                    alert("Hata oluştu.");
+                    btn.innerHTML = eskiHtml;
+                }
+                btn.disabled = false;
+            }).fail(function() {
+                alert("Bağlantı hatası.");
+                btn.innerHTML = eskiHtml;
+                btn.disabled = false;
+            });
+        }
+    </script>
+}

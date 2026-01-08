@@ -1,0 +1,91 @@
+﻿@model HaliSahaMVC.Models.RezervasyonYapViewModel
+
+@{
+    ViewData["Title"] = "Rezervasyon Yap";
+}
+
+<div class="content-box">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="text-dark">@Model.Saha.saha_adi için Rezervasyon Yap</h3>
+        <a asp-controller="Sahalar" asp-action="Index" class="btn btn-secondary">
+            Ana Sayfaya Dön
+        </a>
+    </div>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <h5 class="text-dark">1. Tarih Seçin</h5>
+            <form asp-action="Yeni" method="get" id="tarihForm">
+                <input type="hidden" name="sahaId" value="@Model.Saha.saha_id" />
+                <div class="input-group">
+                    <input type="date" name="tarihStr" value="@Model.SecilenTarih.ToString("yyyy-MM-dd")" class="form-control"
+                           min="@DateTime.Today.ToString("yyyy-MM-dd")" onchange="document.getElementById('tarihForm').submit();" />
+                </div>
+            </form>
+        </div>
+
+        <div class="col-md-8">
+            <h5 class="text-dark">2. Müsaitlik Durumu (@Model.SecilenTarih.ToLongDateString())</h5>
+
+            @if (TempData["HataMesaji"] != null)
+            {
+                <div class="alert alert-danger">@TempData["HataMesaji"]</div>
+            }
+
+            <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+                <table class="table table-bordered table-striped table-hover align-middle text-center">
+
+                    <thead style="position: sticky; top: 0; background-color: #f8f9fa; z-index: 1;">
+                        <tr>
+                            <th>Saat Aralığı</th>
+                            <th>Durum</th>
+                            <th>İşlem</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var saat in Model.SaatDilimleri)
+                        {
+                            var bitisSaati = saat.Baslangic.Add(TimeSpan.FromHours(1));
+                            var saatMetni = $"{saat.Baslangic:hh\\:mm} - {bitisSaati:hh\\:mm}";
+                            bool gecmisSaatMi = Model.SecilenTarih.Date == DateTime.Today.Date && saat.Baslangic < DateTime.Now.TimeOfDay;
+
+                            <tr>
+                                <td>@saatMetni</td>
+
+                                <td>
+                                    @if (saat.DoluMu || gecmisSaatMi)
+                                    {
+                                        <span class="badge bg-danger">Dolu</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success">Müsait</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    @if (saat.DoluMu || gecmisSaatMi)
+                                    {
+                                        <button class="btn btn-secondary btn-sm" disabled>Seçilemez</button>
+                                    }
+                                    else
+                                    {
+                                        <form asp-action="Kaydet" method="post" onsubmit="return confirm('Rezervasyonu onaylıyor musunuz? (@saatMetni)');">
+                                            <input type="hidden" name="sahaId" value="@Model.Saha.saha_id" />
+                                            <input type="hidden" name="tarih" value="@Model.SecilenTarih.ToString("yyyy-MM-dd")" />
+                                            <input type="hidden" name="saat" value="@saat.Baslangic" />
+                                            <button type="submit" class="btn btn-success btn-sm">Rezerve Et</button>
+                                        </form>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>

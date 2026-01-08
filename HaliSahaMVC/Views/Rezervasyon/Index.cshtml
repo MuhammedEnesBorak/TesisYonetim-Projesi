@@ -1,0 +1,217 @@
+﻿@model List<HaliSahaMVC.Models.Rezervasyon>
+
+@{
+    ViewData["Title"] = "Rezervasyonlarım";
+
+    int currentUserId = ViewBag.CurrentUserId != null ? (int)ViewBag.CurrentUserId : 0;
+
+    // Şu anki zaman
+    var suAn = DateTime.Now;
+
+    // GELECEK MAÇLAR:
+    var gelecekMaclar = Model
+        .Where(r => r.tarih.Date.Add(r.bitis_saat) > suAn)
+        .OrderBy(r => r.tarih)
+        .ThenBy(r => r.baslangic_saat)
+        .ToList();
+
+    // GEÇMİŞ MAÇLAR:
+    var gecmisMaclar = Model
+        .Where(r => r.tarih.Date.Add(r.bitis_saat) <= suAn)
+        .OrderByDescending(r => r.tarih)
+        .ThenByDescending(r => r.baslangic_saat)
+        .ToList();
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="fas fa-calendar-check"></i> Maçlarım</h2>
+        <a asp-controller="Sahalar" asp-action="Index" class="btn btn-primary">
+            <i class="fas fa-plus"></i> Yeni Rezervasyon Yap
+        </a>
+    </div>
+
+    @if (TempData["BasariMesaji"] != null)
+    {
+        <div class="alert alert-success">@TempData["BasariMesaji"]</div>
+    }
+    @if (TempData["HataMesaji"] != null)
+    {
+        <div class="alert alert-danger">@TempData["HataMesaji"]</div>
+    }
+
+    <div class="card shadow-sm mb-5 border-primary">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0"><i class="fas fa-hourglass-half"></i> Gelecek Maçlar</h5>
+        </div>
+        <div class="card-body p-0">
+            @if (gelecekMaclar.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Tarih</th>
+                                <th>Saat Aralığı</th>
+                                <th>Saha</th>
+                                <th>Durum</th>
+                                <th>Rolünüz</th>
+                                <th class="text-center">Kadro & Sohbet</th>
+                                <th class="text-end">İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in gelecekMaclar)
+                            {
+                                bool isOwner = (item.kullanıcı_id == currentUserId);
+
+                                <tr>
+                                    <td class="fw-bold">@item.tarih.ToString("dd MMMM yyyy")</td>
+                                    <td>
+                                        <span class="badge bg-light text-dark border">
+                                            @item.baslangic_saat.ToString(@"hh\:mm") - @item.bitis_saat.ToString(@"hh\:mm")
+                                        </span>
+                                    </td>
+                                    <td>@(item.Saha != null ? item.Saha.saha_adi : "Saha Bilgisi Yok")</td>
+                                    <td>
+                                        @if (item.durum.ToLower() == "onaylandi")
+                                        {
+                                            <span class="badge bg-success">Onaylandı</span>
+                                        }
+                                        else if (item.durum.ToLower() == "beklemede")
+                                        {
+                                            <span class="badge bg-warning text-dark">Onay Bekliyor</span>
+                                        }
+                                        else if (item.durum.ToLower() == "iptal")
+                                        {
+                                            <span class="badge bg-secondary">İptal Edildi</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">@item.durum</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (isOwner)
+                                        {
+                                            <span class="badge bg-info text-dark">Organizator</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">Oyuncu</span>
+                                        }
+                                    </td>
+                                    <td class="text-center">
+                                        @if (item.durum.ToLower() != "iptal")
+                                        {
+                                            <a asp-controller="Rezervasyon" asp-action="MacKadrosu" asp-route-id="@item.rez_id"
+                                               class="btn btn-sm @(isOwner ? "btn-outline-info" : "btn-outline-secondary")">
+                                                <i class="@(isOwner ? "fas fa-users-cog" : "fas fa-eye")"></i>
+                                                @(isOwner ? "Yönet" : "Gör")
+                                            </a>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">-</span>
+                                        }
+                                    </td>
+                                    <td class="text-end">
+                                        @if (isOwner && (item.durum.ToLower() == "beklemede" || item.durum.ToLower() == "onaylandi"))
+                                        {
+                                            <form asp-action="IptalEt" method="post" class="d-inline" onsubmit="return confirm('Rezervasyonu iptal etmek istediğinize emin misiniz?');">
+                                                <input type="hidden" name="rezId" value="@item.rez_id" />
+                                                <button type="submit" class="btn btn-outline-danger btn-sm">İptal Et</button>
+                                            </form>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="p-4 text-center text-muted">
+                    <i class="fas fa-calendar-times fa-2x mb-2"></i>
+                    <p>Gelecek maçınız bulunmuyor.</p>
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-secondary">
+        <div class="card-header bg-secondary text-white">
+            <h5 class="mb-0"><i class="fas fa-history"></i> Geçmiş Maçlar</h5>
+        </div>
+        <div class="card-body p-0">
+            @if (gecmisMaclar.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Tarih</th>
+                                <th>Saat Aralığı</th>
+                                <th>Saha</th>
+                                <th>Durum</th>
+                                <th class="text-center">İşlem</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in gecmisMaclar)
+                            {
+                                <tr>
+                                    <td class="text-muted">@item.tarih.ToString("dd MMMM yyyy")</td>
+                                    <td>
+                                        <span class="text-muted">
+                                            @item.baslangic_saat.ToString(@"hh\:mm") - @item.bitis_saat.ToString(@"hh\:mm")
+                                        </span>
+                                    </td>
+                                    <td>@(item.Saha != null ? item.Saha.saha_adi : "-")</td>
+                                    <td>
+                                        @if (item.durum.ToLower() == "onaylandi" || item.durum.ToLower() == "tamamlandi")
+                                        {
+                                            <span class="badge bg-success">Tamamlandı</span>
+                                        }
+                                        else if (item.durum.ToLower() == "iptal")
+                                        {
+                                            <span class="badge bg-secondary">İptal</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">@item.durum</span>
+                                        }
+                                    </td>
+
+                                    <td class="text-center">
+                                        <div class="btn-group" role="group">
+                                            <a asp-controller="Rezervasyon" asp-action="MacKadrosu" asp-route-id="@item.rez_id"
+                                               class="btn btn-outline-secondary btn-sm" title="Detay ve Sohbet">
+                                                <i class="fas fa-comments"></i> Detay
+                                            </a>
+
+                                            @if (item.durum.ToLower() != "iptal" && item.durum.ToLower() != "beklemede")
+                                            {
+                                                <a asp-controller="Rezervasyon" asp-action="Puanla" asp-route-id="@item.rez_id"
+                                                   class="btn btn-outline-warning btn-sm" title="Puan Ver">
+                                                    <i class="fas fa-star"></i> Puanla
+                                                </a>
+                                            }
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="p-4 text-center text-muted">
+                    <p class="mb-0">Geçmiş rezervasyon kaydı yok.</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>

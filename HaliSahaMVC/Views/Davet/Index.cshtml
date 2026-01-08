@@ -1,0 +1,76 @@
+﻿@model List<HaliSahaMVC.Models.DavetListesiViewModel>
+
+@{
+    ViewData["Title"] = "Gelen Maç Davetleri";
+}
+
+<div class="container mt-4">
+    <div class="d-flex align-items-center mb-4 border-bottom pb-2">
+        <h2 class="me-3 text-primary"><i class="fas fa-envelope-open-text"></i> Gelen Davetler</h2>
+        @if (Model.Any())
+        {
+            <span class="badge bg-danger rounded-pill">@Model.Count Yeni</span>
+        }
+    </div>
+
+    @if (TempData["BasariMesaji"] != null)
+    {
+        <div class="alert alert-success">@TempData["BasariMesaji"]</div>
+    }
+    @if (TempData["HataMesaji"] != null)
+    {
+        <div class="alert alert-danger">@TempData["HataMesaji"]</div>
+    }
+
+    @if (Model.Any())
+    {
+        <div class="row">
+            @foreach (var davet in Model)
+            {
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card border-primary shadow-sm h-100">
+                        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                            <span class="fw-bold"><i class="fas fa-user-friends"></i> @davet.GonderenAdSoyad</span>
+                            <span class="badge bg-light text-primary small">Seni Çağırıyor!</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title text-dark">@davet.SahaAdi</h5>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li class="mb-2"><i class="fas fa-calendar-alt text-muted me-2"></i> @davet.Tarih</li>
+                                <li><i class="fas fa-clock text-muted me-2"></i> @davet.Saat</li>
+                            </ul>
+
+                            <hr />
+
+                            <div class="d-flex gap-2">
+                                <form asp-action="Cevapla" method="post" class="flex-fill">
+                                    <input type="hidden" name="davetId" value="@davet.DavetId" />
+                                    <input type="hidden" name="cevap" value="Kabul" />
+                                    <button type="submit" class="btn btn-success w-100">
+                                        <i class="fas fa-check"></i> Katıl
+                                    </button>
+                                </form>
+
+                                <form asp-action="Cevapla" method="post" class="flex-fill">
+                                    <input type="hidden" name="davetId" value="@davet.DavetId" />
+                                    <input type="hidden" name="cevap" value="Red" />
+                                    <button type="submit" class="btn btn-outline-danger w-100">
+                                        <i class="fas fa-times"></i> Reddet
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5 bg-light rounded border border-dashed">
+            <i class="fas fa-inbox fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">Şu an bekleyen davetin yok.</h4>
+            <p class="text-secondary">Arkadaşların seni maça çağırdığında davetler burada görünecek.</p>
+        </div>
+    }
+</div>

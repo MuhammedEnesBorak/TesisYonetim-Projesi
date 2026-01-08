@@ -1,0 +1,178 @@
+﻿@model HaliSahaMVC.Models.RezervasyonYonetimiViewModel
+@using System.Globalization
+
+@{
+    ViewData["Title"] = "Rezervasyon Yönetimi";
+
+    var durumSecenekleri = new List<SelectListItem>
+    {
+        new SelectListItem { Text = "Tümü", Value = "tümü" },
+        new SelectListItem { Text = "Beklemede", Value = "beklemede" },
+        new SelectListItem { Text = "Onaylandı", Value = "onaylandi" },
+        new SelectListItem { Text = "İptal Edildi", Value = "iptal" },
+        new SelectListItem { Text = "Reddedildi", Value = "reddedildi" }
+    };
+}
+
+<div class="content-box">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1><i class="fas fa-calendar-alt"></i> Rezervasyon Yönetimi</h1>
+        <a asp-action="ManuelRezervasyonEkle" class="btn btn-primary">
+            <i class="fas fa-plus-circle"></i> Manuel Kayıt
+        </a>
+    </div>
+
+    @if (TempData["BasariMesaji"] != null)
+    {
+        <div class="alert alert-success">@TempData["BasariMesaji"]</div>
+    }
+    @if (TempData["HataMesaji"] != null)
+    {
+        <div class="alert alert-danger">@TempData["HataMesaji"]</div>
+    }
+
+    <div class="card card-body mb-4 bg-light border">
+        <form asp-action="RezervasyonYonetimi" method="get" class="row g-2 align-items-end">
+            <div class="col-md-3">
+                <label class="form-label fw-bold small">Durum</label>
+                <select asp-for="SeciliDurum" asp-items="durumSecenekleri" class="form-select form-select-sm"></select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label fw-bold small">Saha</label>
+                <select asp-for="SeciliSahaId" asp-items="Model.SahaListesi" class="form-select form-select-sm">
+                    <option value="">Tüm Sahalar</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label fw-bold small">Tarih</label>
+                <input asp-for="SeciliTarih" type="date" class="form-control form-control-sm" />
+            </div>
+            <div class="col-md-3">
+                <button type="submit" class="btn btn-primary btn-sm w-100">Filtrele</button>
+            </div>
+        </form>
+    </div>
+
+    @if (!Model.Rezervasyonlar.Any())
+    {
+        <div class="alert alert-info text-center">
+            Kayıt bulunamadı.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive shadow-sm">
+            <table class="table table-hover table-bordered mb-0">
+                <thead class="table-dark text-center">
+                    <tr>
+                        <th>Tarih</th>
+                        <th>Saat</th>
+                        <th>Saha Adı</th>
+                        <th>Müşteri</th>
+                        <th>Durum</th>
+                        <th style="width: 220px;">İşlemler</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white">
+                    @foreach (var rez in Model.Rezervasyonlar)
+                    {
+                        <tr class="align-middle">
+                            <td class="text-center fw-bold">@rez.tarih.ToString("dd.MM.yyyy")</td>
+
+                            <td class="text-center">
+                                @rez.baslangic_saat.ToString(@"hh\:mm") - @rez.bitis_saat.ToString(@"hh\:mm")
+                            </td>
+
+                            <td>
+                                @if (rez.Saha != null)
+                                {
+                                    @rez.Saha.saha_adi
+                                }
+                                else
+                                {
+                                    <span class="text-danger small">Silinmiş Saha</span>
+                                }
+                            </td>
+
+                            <td>
+                                @if (rez.Kullanıcı != null)
+                                {
+                                    <i class="fas fa-user text-primary me-1"></i> @rez.Kullanıcı.ad_soyad
+                                }
+                                else if (!string.IsNullOrEmpty(rez.misafir_adı))
+                                {
+                                    <i class="fas fa-user-tag text-secondary me-1"></i> @rez.misafir_adı <span class="badge bg-light text-dark border">Misafir</span>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">-</span>
+                                }
+                            </td>
+
+                            <td class="text-center">
+                                @if (rez.durum.ToLower() == "onaylandi")
+                                {
+                                    <span class="badge bg-success w-100">Onaylandı</span>
+                                }
+                                else if (rez.durum.ToLower() == "beklemede")
+                                {
+                                    <span class="badge bg-warning text-dark w-100">Beklemede</span>
+                                }
+                                else if (rez.durum.ToLower() == "reddedildi")
+                                {
+                                    <span class="badge bg-danger w-100">Reddedildi</span>
+                                }
+                                else if (rez.durum.ToLower() == "iptal")
+                                {
+                                    <span class="badge bg-secondary w-100">İptal</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-light text-dark border w-100">@rez.durum</span>
+                                }
+                            </td>
+
+                            <td class="text-center">
+                                @if (rez.durum.ToLower() == "beklemede")
+                                {
+                                    <div class="btn-group btn-group-sm" role="group">
+                                        <form asp-action="DurumGuncelle" method="post">
+                                            <input type="hidden" name="rezId" value="@rez.rez_id" />
+                                            <input type="hidden" name="yeniDurum" value="onaylandi" />
+                                            <button type="submit" class="btn btn-outline-success" title="Onayla"><i class="fas fa-check"></i></button>
+                                        </form>
+                                        <form asp-action="DurumGuncelle" method="post" class="ms-1">
+                                            <input type="hidden" name="rezId" value="@rez.rez_id" />
+                                            <input type="hidden" name="yeniDurum" value="reddedildi" />
+                                            <button type="submit" class="btn btn-outline-danger" title="Reddet"><i class="fas fa-times"></i></button>
+                                        </form>
+                                    </div>
+                                }
+                                else if (rez.durum.ToLower() == "onaylandi")
+                                {
+                                    var baslangic = rez.tarih.Date.Add(rez.baslangic_saat);
+                                    if (baslangic > DateTime.Now)
+                                    {
+                                        <form asp-action="DurumGuncelle" method="post">
+                                            <input type="hidden" name="rezId" value="@rez.rez_id" />
+                                            <input type="hidden" name="yeniDurum" value="iptal" />
+                                            <button type="submit" class="btn btn-outline-secondary btn-sm w-100">İptal Et</button>
+                                        </form>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted small">Tamamlandı</span>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted small">-</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

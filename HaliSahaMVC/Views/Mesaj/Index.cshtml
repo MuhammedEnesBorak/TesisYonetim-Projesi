@@ -1,0 +1,371 @@
+﻿@{
+    ViewData["Title"] = "Mesajlarım";
+}
+
+<div class="container-fluid py-3" style="max-width: 1400px;">
+    <div class="row g-3" style="height: 85vh;">
+
+        <div class="col-md-4 col-lg-3 d-flex flex-column h-100">
+            <div class="card shadow-sm border-0 h-100 overflow-hidden">
+                <div class="p-3 bg-primary text-white d-flex flex-column gap-2">
+                    <h5 class="mb-0"><i class="fas fa-comments"></i> Mesajlar</h5>
+                    <div class="input-group mt-2">
+                        <span class="input-group-text bg-white border-0 text-primary"><i class="fas fa-search"></i></span>
+                        <input type="text" id="searchInput" class="form-control border-0" placeholder="Kullanıcı ara..." autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="list-group list-group-flush flex-grow-1 overflow-auto bg-light" id="kisi-listesi">
+                    <div class="text-center p-4 text-muted">
+                        <i class="fas fa-circle-notch fa-spin"></i> Yükleniyor...
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8 col-lg-9 d-flex flex-column h-100">
+            <div class="card shadow-sm border-0 h-100 overflow-hidden position-relative bg-white d-flex flex-column">
+
+                <div class="p-3 border-bottom d-flex align-items-center bg-white justify-content-between shadow-sm flex-shrink-0"
+                     id="chat-header"
+                     style="display:none; height: 75px; z-index: 10; cursor: pointer;"
+                     onclick="gitProfile()"
+                     title="Profili Görüntüle">
+
+                    <div class="d-flex align-items-center">
+                        <div id="header-initial-box" class="avatar-circle bg-primary text-white me-3 fw-bold">
+                            <span id="header-initial">A</span>
+                        </div>
+
+                        <img id="header-img" src="" class="rounded-circle me-3 border border-2 border-primary"
+                             style="width: 45px; height: 45px; object-fit: cover; display: none;" alt="Profil">
+
+                        <div>
+                            <h6 class="mb-0 fw-bold text-dark" id="chat-title">Kullanıcı Adı</h6>
+                            <span class="badge bg-secondary rounded-pill" id="chat-role" style="font-size: 0.7rem;">Rol</span>
+                        </div>
+                    </div>
+
+                    <div class="text-muted">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <div class="flex-grow-1 p-4 overflow-auto chat-bg" id="dm-box" style="display:none;">
+                </div>
+
+                <div class="p-3 bg-white border-top flex-shrink-0" id="chat-footer" style="display:none;">
+                    <form id="dm-form" class="d-flex gap-2 align-items-center">
+                        <input type="hidden" id="aktifAliciId" />
+
+                        <input type="text" id="txtDm" class="form-control border-0 bg-light py-2"
+                               placeholder="Mesajınızı yazın..." autocomplete="off" required style="border-radius: 20px;">
+
+                        <button type="submit" class="btn btn-primary rounded-circle d-flex align-items-center justify-content-center shadow-sm"
+                                style="width: 45px; height: 45px;">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div id="no-chat-selected" class="position-absolute top-50 start-50 translate-middle text-center text-muted">
+                    <i class="far fa-comments fa-4x mb-3 text-secondary opacity-50"></i>
+                    <h5>Mesajlaşmak için bir kişi seçin</h5>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .chat-bg {
+        background-color: #f5f7fb;
+        background-image: radial-gradient(#e1e4ea 1px, transparent 1px);
+        background-size: 20px 20px;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #cbd5e0;
+        border-radius: 10px;
+    }
+
+    .kisi-item {
+        cursor: pointer;
+        border: none;
+        border-bottom: 1px solid #eee;
+        background: white;
+        transition: 0.2s;
+    }
+
+        .kisi-item:hover {
+            background-color: #f8f9fa;
+            padding-left: 20px;
+        }
+
+        .kisi-item.active {
+            background-color: #eef2ff !important;
+            border-left: 4px solid #0d6efd;
+        }
+
+    .avatar-circle {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        flex-shrink: 0;
+    }
+
+    .message-row {
+        display: flex;
+        margin-bottom: 15px;
+        width: 100%;
+    }
+
+    .message-bubble {
+        max-width: 70%;
+        padding: 10px 15px;
+        border-radius: 12px;
+        position: relative;
+        font-size: 0.95rem;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .message-row.mine {
+        justify-content: flex-end;
+    }
+
+        .message-row.mine .message-bubble {
+            background-color: #0d6efd;
+            color: white;
+            border-bottom-right-radius: 2px;
+        }
+
+    .message-row.others {
+        justify-content: flex-start;
+    }
+
+        .message-row.others .message-bubble {
+            background-color: white;
+            color: #333;
+            border-bottom-left-radius: 2px;
+            border: 1px solid #eee;
+        }
+
+    .message-time {
+        font-size: 0.65rem;
+        text-align: right;
+        margin-top: 4px;
+        display: block;
+        opacity: 0.8;
+    }
+</style>
+
+<script>
+    var aktifAliciId = 0;
+    var searchTimeout;
+    var dmBox = document.getElementById("dm-box");
+    var hedefId = @(ViewBag.HedefAliciId ?? 0);
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+        loadKisiler(function() {
+            if (hedefId > 0) {
+                var userElement = document.getElementById('user-' + hedefId);
+                if (userElement) {
+                    userElement.click();
+                } else {
+                    // Listede yoksa bile seçili hale getir (Arama yapıp bulmuş gibi)
+                    // (Burada isim/rol verisi olmadığı için varsayılan basıyoruz, detay önemli değil)
+                    selectUser(hedefId, "Seçilen Kullanıcı", "Kullanıcı", null);
+                }
+            }
+        });
+
+        // Sohbeti canlı tut
+        setInterval(function() {
+            if(aktifAliciId > 0) loadChat(aktifAliciId, false);
+        }, 3000);
+
+        document.getElementById("dm-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            sendMessage();
+        });
+
+        document.getElementById("searchInput").addEventListener("input", function() {
+            var term = this.value;
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(function() {
+                if(term.trim().length > 0) searchUsers(term);
+                else loadKisiler();
+            }, 500);
+        });
+    });
+
+    function gitProfile() {
+        if (aktifAliciId > 0) window.location.href = '/Profil/Detay/' + aktifAliciId;
+    }
+
+    function loadKisiler(callback) {
+        $.get('/Mesaj/GetKisiler', function(data) {
+            renderList(data, "Son Sohbetler");
+            if (callback) callback();
+        });
+    }
+
+    function searchUsers(term) {
+        document.getElementById("kisi-listesi").innerHTML = '<div class="text-center p-4 text-muted"><i class="fas fa-spinner fa-spin"></i> Aranıyor...</div>';
+        $.get('/Mesaj/KullaniciAra?term=' + term, function(data) {
+            if(!data || data.length === 0) document.getElementById("kisi-listesi").innerHTML = '<div class="p-3 text-center text-muted">Kullanıcı bulunamadı.</div>';
+            else renderList(data, "Arama Sonuçları");
+        });
+    }
+
+    function renderList(data, title) {
+        var html = `<div class="p-2 small text-uppercase text-muted fw-bold bg-light ps-3">${title}</div>`;
+
+        if(!data || data.length === 0) {
+            html += '<div class="p-4 text-center text-muted small">Henüz mesajınız yok.</div>';
+        } else {
+            data.forEach(k => {
+                // Büyük/Küçük harf duyarlılığı için kontrol
+                var id = k.kullaniciId || k.KullaniciId;
+                var name = k.adSoyad || k.AdSoyad;
+                var rol = k.rol || k.Rol || "Oyuncu";
+                var img = k.profilResmi || k.ProfilResmi || null; // Resim yolu
+
+                var initials = name ? name.charAt(0).toUpperCase() : "?";
+
+                // --- LİSTEDEKİ AVATAR AYARI ---
+                var avatarHtml = "";
+                // Eğer resim varsa <img> etiketi koy
+                if(img && img !== "null" && img.trim() !== "") {
+                    // Resim yolunun başına / işareti yoksa ekleyebiliriz veya olduğu gibi kullanabiliriz
+                    // Genelde veritabanında '/images/...' şeklinde tutulur.
+                    avatarHtml = `<img src="${img}" class="rounded-circle me-3 border" style="width:45px; height:45px; object-fit:cover;">`;
+                } else {
+                    // Resim yoksa Baş Harf kutusu koy
+                    avatarHtml = `<div class="avatar-circle bg-light text-primary border me-3">${initials}</div>`;
+                }
+                // ------------------------------
+
+                // img değişkenini ' işareti sorunu olmaması için kaçış karakteriyle gönderebiliriz ama basit string yeterli
+                // selectUser fonksiyonuna 'img' değişkenini de gönderiyoruz
+                html += `
+                    <a onclick="selectUser(${id}, '${name}', '${rol}', '${img ? img.replace(/\\/g, '\\\\') : ''}')" class="list-group-item list-group-item-action kisi-item py-3" id="user-${id}">
+                        <div class="d-flex w-100 align-items-center">
+                            ${avatarHtml}
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0 text-dark fw-bold">${name}</h6>
+                                <span class="badge bg-secondary rounded-pill" style="font-size: 0.65rem;">${rol}</span>
+                            </div>
+                            <i class="fas fa-chevron-right text-muted small"></i>
+                        </div>
+                    </a>`;
+            });
+        }
+        document.getElementById("kisi-listesi").innerHTML = html;
+
+        if(aktifAliciId > 0) {
+            var activeEl = document.getElementById('user-' + aktifAliciId);
+            if(activeEl) activeEl.classList.add('active');
+        }
+    }
+
+    // Seçim yapıldığında Header'ı güncelle
+    function selectUser(userId, userName, userRole, imgUrl) {
+        aktifAliciId = userId;
+        document.getElementById("aktifAliciId").value = userId;
+        document.getElementById("chat-title").innerText = userName;
+        document.getElementById("chat-role").innerText = userRole || "Kullanıcı";
+
+        // --- HEADER FOTOĞRAF AYARI ---
+        var initialBox = document.getElementById("header-initial-box");
+        var imgBox = document.getElementById("header-img");
+
+        if (imgUrl && imgUrl !== 'null' && imgUrl.trim() !== '') {
+            // Resim VARSA: Harfi gizle, resmi göster
+            initialBox.style.display = "none";
+            imgBox.src = imgUrl;
+            imgBox.style.display = "block";
+        } else {
+            // Resim YOKSA: Resmi gizle, harfi göster
+            imgBox.style.display = "none";
+            initialBox.style.display = "flex";
+            document.getElementById("header-initial").innerText = userName.charAt(0).toUpperCase();
+        }
+        // -----------------------------
+
+        document.getElementById("chat-header").style.display = "flex";
+        document.getElementById("dm-box").style.display = "block";
+        document.getElementById("chat-footer").style.display = "block";
+        document.getElementById("no-chat-selected").style.display = "none";
+
+        document.querySelectorAll('.kisi-item').forEach(el => el.classList.remove('active'));
+        var selectedEl = document.getElementById('user-' + userId);
+        if(selectedEl) selectedEl.classList.add('active');
+
+        loadChat(userId, true);
+    }
+
+    function loadChat(userId, scrollEnAlt) {
+        $.get('/Mesaj/GetSohbet?digerUserId=' + userId, function(data) {
+            var html = "";
+            if(!data || data.length === 0) {
+                 html = '<div class="text-center text-muted mt-5 pt-5"><i class="far fa-comments fa-2x mb-2"></i><br>Mesajlaşmaya başlayın!</div>';
+            } else {
+                data.forEach(msg => {
+                    var rowClass = msg.benimMesajimMi ? "mine" : "others";
+                    html += `
+                        <div class="message-row ${rowClass}">
+                            <div class="message-bubble">
+                                <span>${msg.icerik}</span>
+                                <span class="message-time">
+                                    ${msg.tarihSaat} ${msg.benimMesajimMi ? '<i class="fas fa-check text-white ms-1" style="font-size:0.6rem"></i>' : ''}
+                                </span>
+                            </div>
+                        </div>`;
+                });
+            }
+            if(dmBox.innerHTML.length !== html.length || dmBox.innerHTML.includes("Mesajlaşmaya başlayın")) {
+                dmBox.innerHTML = html;
+                if(scrollEnAlt) dmBox.scrollTop = dmBox.scrollHeight;
+            }
+        });
+    }
+
+    function sendMessage() {
+        var txt = document.getElementById("txtDm");
+        var mesaj = txt.value;
+        if (!mesaj.trim() || aktifAliciId === 0) return;
+
+        $.post('/Mesaj/Gonder', { aliciId: aktifAliciId, mesaj: mesaj }, function(res) {
+            if(res.basarili) {
+                txt.value = "";
+                loadChat(aktifAliciId, true);
+
+                // Eğer arama kutusu doluysa temizle ve listeyi yenile
+                if(document.getElementById("searchInput").value.length > 0) {
+                     document.getElementById("searchInput").value = "";
+                }
+                loadKisiler(function() {
+                     var selectedEl = document.getElementById('user-' + aktifAliciId);
+                     if(selectedEl) selectedEl.classList.add('active');
+                });
+            } else {
+                alert("Mesaj gönderilemedi.");
+            }
+        });
+    }
+</script>

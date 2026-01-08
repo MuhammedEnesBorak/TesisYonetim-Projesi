@@ -1,0 +1,131 @@
+﻿@model HaliSahaMVC.Models.Kullanıcı
+@{
+    ViewData["Title"] = "Profilim";
+}
+
+<div class="container mt-5 mb-5" style="max-width: 800px;">
+
+    @if (TempData["BasariMesaji"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert">
+            <i class="fas fa-check-circle me-2"></i> @TempData["BasariMesaji"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow-lg border-0 overflow-hidden rounded-3">
+
+        <div class="position-relative" style="height: 140px; background: linear-gradient(135deg, #212529, #495057);">
+            <div class="position-absolute top-0 end-0 p-3">
+                <i class="fas fa-user-circle text-white-50 fa-2x"></i>
+            </div>
+        </div>
+
+        <div class="card-body text-center position-relative pt-0">
+            <div class="position-absolute start-50 translate-middle" style="top: 0px;">
+                <div class="bg-white p-1 rounded-circle shadow-sm">
+                    @if (!string.IsNullOrEmpty(Model.profil_resmi))
+                    {
+                        <img src="@Model.profil_resmi" alt="Profil" class="rounded-circle border" style="width: 110px; height: 110px; object-fit: cover;">
+                    }
+                    else
+                    {
+                        <div class="d-flex align-items-center justify-content-center bg-light text-dark rounded-circle fw-bold border" style="width: 110px; height: 110px; font-size: 3rem;">
+                            @(Model.ad_soyad?.Length > 0 ? Model.ad_soyad.Substring(0, 1).ToUpper() : "?")
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div style="margin-top: 65px;">
+                <h3 class="fw-bold mb-1">@Model.ad_soyad</h3>
+                <p class="text-muted mb-2 small"><i class="far fa-envelope me-1"></i> @Model.email</p>
+
+                <div class="mb-4 d-flex justify-content-center gap-2">
+                    <span class="badge bg-dark text-light fs-6 px-3 py-2 shadow-sm rounded-pill">
+                        <i class="fas fa-futbol"></i> @(Model.mevki ?? "Mevki Yok")
+                    </span>
+                    @if (!string.IsNullOrEmpty(Model.yan_mevki))
+                    {
+                        <span class="badge bg-secondary text-light fs-6 px-3 py-2 shadow-sm rounded-pill">
+                            <i class="fas fa-running"></i> @Model.yan_mevki
+                        </span>
+                    }
+                </div>
+
+                <a asp-action="Duzenle" class="btn btn-outline-dark fw-bold px-5 py-2 rounded-pill shadow-sm transition-btn">
+                    <i class="fas fa-cog me-2"></i> Profili Düzenle
+                </a>
+            </div>
+
+            <hr class="my-4 text-muted" />
+
+            <div class="row text-center mt-3">
+                <div class="col-3 border-end">
+                    <h4 class="fw-bold mb-0 text-primary">@(Model.yetenek_puani ?? 0)</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Yetenek</small>
+                </div>
+
+                <div class="col-3 border-end">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.MacSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Maçlar</small>
+                </div>
+
+                <div class="col-3 border-end" style="cursor: pointer;" onclick="listeyiAc('takipettiklerim', @Model.kullanıcı_id)">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.TakipEdilenSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Takip Edilen</small>
+                </div>
+
+                <div class="col-3" style="cursor: pointer;" onclick="listeyiAc('takipciler', @Model.kullanıcı_id)">
+                    <h4 class="fw-bold mb-0 text-dark">@ViewBag.TakipciSayisi</h4>
+                    <small class="text-uppercase text-muted fw-bold" style="font-size: 0.65rem;">Takipçi</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="listeModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header border-bottom-0">
+                <h5 class="modal-title fw-bold" id="listeModalBaslik">Liste</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0" id="listeModalBody" style="max-height: 400px; overflow-y: auto;">
+                <div class="text-center p-3">
+                    <div class="spinner-border text-primary" role="status"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function listeyiAc(tip, userId) {
+            var modal = new bootstrap.Modal(document.getElementById('listeModal'));
+            var baslik = "";
+            var url = "";
+
+            if (tip === 'takipciler') {
+                baslik = "Takipçiler";
+                url = "/Profil/TakipciListesiGetir?userId=" + userId;
+            } else {
+                baslik = "Takip Edilenler";
+                url = "/Profil/TakipEttiklerimListesiGetir?userId=" + userId;
+            }
+
+            $("#listeModalBaslik").text(baslik);
+            $("#listeModalBody").html('<div class="text-center p-3"><div class="spinner-border text-primary"></div></div>');
+
+            modal.show();
+
+            $("#listeModalBody").load(url, function(response, status, xhr) {
+                if (status == "error") {
+                    $("#listeModalBody").html("<div class='p-3 text-center text-danger'>Liste yüklenirken hata oluştu.</div>");
+                }
+            });
+        }
+    </script>
+}

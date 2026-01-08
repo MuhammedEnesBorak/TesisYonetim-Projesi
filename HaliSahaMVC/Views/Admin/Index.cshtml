@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Admin Paneli";
+}
+
+<div class="content-box">
+    <h1><i class="fas fa-user-shield"></i> Admin Paneli</h1>
+    <p class="lead">Sistem yönetimi ve kullanıcı işlemleri merkezi.</p>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card text-white bg-primary h-100">
+                <div class="card-header fw-bold"><i class="fas fa-users"></i> Kullanıcı Yönetimi</div>
+                <div class="card-body">
+                    <h5 class="card-title">Kullanıcılar ve Roller</h5>
+                    <p class="card-text">
+                        Sisteme kayıtlı tüm kullanıcıları listele. Müşterileri "Saha Sahibi" olarak yetkilendir veya yetkilerini al.
+                    </p>
+                    <a asp-action="Kullanicilar" class="btn btn-light text-primary fw-bold">Yönetime Git</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card text-white bg-success h-100">
+                <div class="card-header fw-bold"><i class="fas fa-futbol"></i> Saha Yönetimi</div>
+                <div class="card-body">
+                    <h5 class="card-title">Tüm Sahalar</h5>
+                    <p class="card-text">
+                        Sistemdeki tüm halı sahaları görüntüle. Uygunsuz sahaları sistemden kaldır (Yakında).
+                    </p>
+                    <a asp-action="Sahalar" class="btn btn-light text-success fw-bold">Yönetime Git</a>
+            </div>
+        </div>
+    </div>
+</div>

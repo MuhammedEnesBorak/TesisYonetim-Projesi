@@ -1,0 +1,33 @@
+﻿@model List<HaliSaha.Models.SahaViewModel>
+
+<div class="container mt-4">
+    <h3>Mevcut Sahalar</h3>
+    <table class="table table-striped mt-3">
+        <thead>
+            <tr>
+                <th>Saha Adı</th>
+                <th>Konum</th>
+                <th>Fiyat</th>
+                <th>Kapasite</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var saha in Model)
+            {
+                <tr>
+                    <td>@saha.saha_adi</td>
+                    <td>@saha.konum</td>
+                    <td>@saha.fiyat ₺</td>
+                    <td>@saha.kapasite</td>
+                    <td>
+                        <a class="btn btn-primary btn-sm"
+                           asp-controller="Rezervasyon"
+                           asp-action="Yeni"
+                           asp-route-id="@saha.saha_id">Rezervasyon Yap</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

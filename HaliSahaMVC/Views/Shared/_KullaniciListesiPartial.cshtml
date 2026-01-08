@@ -1,0 +1,32 @@
+﻿@using HaliSahaMVC.Models
+@model List<TakipciListesiDto>
+
+<div class="list-group list-group-flush">
+    @if (Model != null && Model.Any())
+    {
+        foreach (var user in Model)
+        {
+            <a asp-controller="Profil" asp-action="Detay" asp-route-id="@user.KullaniciId"
+               class="list-group-item list-group-item-action d-flex align-items-center p-3">
+                <div class="me-3">
+                    @* Eğer DTO'ya ProfilResmi eklersen burayı düzeltebilirsin, şimdilik ikon *@
+                    <div class="bg-light rounded-circle d-flex align-items-center justify-content-center border" style="width: 45px; height: 45px;">
+                        <i class="fas fa-user text-secondary"></i>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="mb-0 fw-bold text-dark">@user.AdSoyad</h6>
+                    <small class="text-muted"><i class="fas fa-futbol me-1"></i> @(user.Mevki ?? "Belirtilmemiş")</small>
+                </div>
+                <i class="fas fa-chevron-right ms-auto text-muted small"></i>
+            </a>
+        }
+    }
+    else
+    {
+        <div class="text-center p-4 text-muted">
+            <i class="far fa-folder-open fa-2x mb-2"></i>
+            <p>Liste boş.</p>
+        </div>
+    }
+</div>

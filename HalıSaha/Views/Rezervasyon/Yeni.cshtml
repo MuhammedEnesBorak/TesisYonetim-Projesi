@@ -1,0 +1,31 @@
+﻿@model HaliSaha.Models.RezervasyonViewModel
+
+<div class="container mt-4">
+    <h3>Rezervasyon Yap</h3>
+
+    <form method="post">
+        <input type="hidden" asp-for="saha_id" />
+
+        <div class="form-group mb-3">
+            <label>Tarih</label>
+            <input asp-for="tarih" type="date" class="form-control" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Başlangıç Saati</label>
+            <input asp-for="baslangic_saat" type="time" class="form-control" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Bitiş Saati</label>
+            <input asp-for="bitis_saat" type="time" class="form-control" required />
+        </div>
+
+        <button class="btn btn-success w-100">Rezervasyon Gönder</button>
+    </form>
+
+    @if (ViewBag.Hata != null)
+    {
+        <div class="alert alert-danger mt-3">@ViewBag.Hata</div>
+    }
+</div>

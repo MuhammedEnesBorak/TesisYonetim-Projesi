@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HaliSahaApi", "Bitirme\HaliSahaApi.csproj", "{26C98D48-DBE8-4475-89AE-211FD9BF366B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HaliSahaMVC", "HaliSahaMVC\HaliSahaMVC.csproj", "{207C7A52-00C1-436C-BB36-4B54FBC519E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26C98D48-DBE8-4475-89AE-211FD9BF366B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26C98D48-DBE8-4475-89AE-211FD9BF366B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26C98D48-DBE8-4475-89AE-211FD9BF366B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26C98D48-DBE8-4475-89AE-211FD9BF366B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{207C7A52-00C1-436C-BB36-4B54FBC519E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{207C7A52-00C1-436C-BB36-4B54FBC519E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{207C7A52-00C1-436C-BB36-4B54FBC519E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{207C7A52-00C1-436C-BB36-4B54FBC519E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

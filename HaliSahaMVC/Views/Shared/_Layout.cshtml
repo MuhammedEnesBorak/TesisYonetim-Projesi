@@ -1,0 +1,246 @@
+﻿@using System.Security.Claims
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Halı Saha Projesi</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <style>
+        body {
+            /* Arkaplan */
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/images/saha.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+        .content-box {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        /* Navbar Özelleştirmeleri */
+        .navbar {
+            background-color: transparent !important;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+
+            .navbar .navbar-brand {
+                font-weight: bold;
+                font-size: 1.5rem;
+                color: white !important;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+            }
+
+            .navbar .nav-link {
+                color: rgba(255, 255, 255, 0.9) !important;
+                font-weight: 500;
+                transition: all 0.3s;
+            }
+
+                .navbar .nav-link:hover {
+                    color: #fff !important;
+                    transform: translateY(-2px);
+                    text-shadow: 0 0 5px rgba(255,255,255,0.5);
+                }
+
+        /* Footer */
+        .footer {
+            background-color: rgba(0, 0, 0, 0.5) !important;
+            color: #ddd !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+        }
+
+        /* --- NAVBAR BUTONLARI (GÜÇLENDİRİLMİŞ CSS) --- */
+        .nav-auth-buttons {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        /* Giriş Yap Butonu */
+        .btn-nav-login {
+            color: #fff !important; /* Varsayılan: Beyaz Yazı */
+            border: 1px solid #fff !important; /* Beyaz Çerçeve */
+            background: transparent !important; /* Şeffaf Arka Plan */
+            border-radius: 20px;
+            padding: 6px 20px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+            .btn-nav-login:hover {
+                background-color: #fff !important; /* Hover: Beyaz Arka Plan */
+                color: #0d6efd !important; /* Hover: Mavi Yazı (Okunabilir) */
+                text-shadow: none !important;
+            }
+
+        /* Kayıt Ol Butonu */
+        .btn-nav-register {
+            background-color: #0d6efd !important; /* Mavi Buton */
+            color: #fff !important; /* Beyaz Yazı */
+            border: 1px solid #0d6efd !important;
+            border-radius: 20px;
+            padding: 6px 20px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+            .btn-nav-register:hover {
+                background-color: #0b5ed7 !important; /* Koyu Mavi Hover */
+                border-color: #0a58ca !important;
+                color: white !important;
+                transform: translateY(-2px);
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" asp-controller="Sahalar" asp-action="Index">
+                    <i class="fas fa-futbol me-2"></i>Halı Saha
+                </a>
+                <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1"></ul>
+
+                    <ul class="navbar-nav align-items-center">
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Rezervasyon" asp-action="Index">
+                                    <i class="fas fa-calendar-alt me-1"></i> Rezervasyonlarım
+                                </a>
+                            </li>
+
+                            <li class="nav-item position-relative mx-2">
+                                <a class="nav-link" asp-controller="Davet" asp-action="Index">
+                                    <i class="fas fa-envelope me-1"></i> Davetlerim
+                                    <span id="davet-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.65rem; display: none;">
+                                        0
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Mesaj" asp-action="Index">
+                                    <i class="fas fa-comment-dots me-1"></i> Mesajlarım
+                                </a>
+                            </li>
+
+                            @if (User.IsInRole("admin"))
+                            {
+                                <li class="nav-item ms-2">
+                                    <a class="nav-link text-warning" asp-controller="Admin" asp-action="Index">Admin</a>
+                                </li>
+                            }
+
+                            @if (User.IsInRole("saha sahibi"))
+                            {
+                                <li class="nav-item dropdown ms-2">
+                                    <a class="nav-link dropdown-toggle text-info" href="#" id="sahaSahibiDropdown" role="button" data-bs-toggle="dropdown">Panel</a>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" asp-controller="SahaSahibi" asp-action="Index">Genel Bakış</a></li>
+                                        <li><a class="dropdown-item" asp-controller="SahaSahibi" asp-action="RezervasyonYonetimi">Rezervasyon Yönetimi</a></li>
+                                        <li><a class="dropdown-item" asp-controller="SahaSahibi" asp-action="Sahalarim">Tesis Yönetimi</a></li>
+                                    </ul>
+                                </li>
+                            }
+
+                            <li class="nav-item dropdown ms-3">
+                                <a class="nav-link dropdown-toggle btn btn-outline-light btn-sm text-white px-3" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="border-radius: 20px;">
+                                    <i class="fas fa-user me-1"></i> @User.Identity.Name
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end shadow border-0" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" asp-controller="Profil" asp-action="Index"><i class="fas fa-id-card me-2 text-muted"></i> Profilim</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" asp-controller="Account" asp-action="Logout"><i class="fas fa-sign-out-alt me-2"></i> Çıkış Yap</a></li>
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item nav-auth-buttons ms-2">
+                                <a class="nav-link btn-nav-login" asp-controller="Account" asp-action="Login">
+                                    <i class="fas fa-sign-in-alt me-1"></i> Giriş Yap
+                                </a>
+                                <a class="nav-link btn-nav-register" asp-controller="Account" asp-action="Register">
+                                    Kayıt Ol
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted mt-5">
+        <div class="container text-center py-3">
+            &copy; @DateTime.Now.Year - Halı Saha Projesi - <a href="#" class="text-white-50">Gizlilik</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <script>
+            $(document).ready(function () {
+                var userId = '@User.FindFirst("UserId")?.Value';
+                // API PORTUNUZU KONTROL EDİN (Örn: 7271)
+                var apiBaseUrl = "https://localhost:7271";
+
+                if (userId && userId !== "") {
+                    // API isteği
+                    $.ajax({
+                        url: apiBaseUrl + '/api/Bildirim/ozet/' + userId,
+                        type: 'GET',
+                        success: function(data) {
+                            // Davet Sayısı varsa
+                            if (data && data.davetSayisi > 0) {
+                                var badge = $('#davet-badge');
+                                badge.text(data.davetSayisi);
+
+                                // Gizliyse göster (Bootstrap d-none class'ını kaldırır)
+                                badge.removeClass('d-none').show();
+                                badge.css('display', 'inline-block'); // Garanti olsun
+
+                                // Efekt
+                                badge.fadeOut(200).fadeIn(200);
+                            }
+                        },
+                        error: function(err) {
+                            console.log("Bildirim API hatası (Önemsiz):", err.statusText);
+                        }
+                    });
+                }
+            });
+        </script>
+    }
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

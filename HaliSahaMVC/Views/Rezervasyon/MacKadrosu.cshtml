@@ -1,0 +1,398 @@
+﻿@model HaliSahaMVC.Models.MacKadrosuViewModel
+
+@{
+    ViewData["Title"] = "Takım Kadrosu";
+    int currentUserId = ViewBag.CurrentUserId != null ? (int)ViewBag.CurrentUserId : 0;
+    bool isOwner = (Model.RezervasyonBilgisi.kullanıcı_id == currentUserId);
+
+    var havuz = Model.Oyuncular.Where(o => o.Takim == "H").ToList();
+    var takimA = Model.Oyuncular.Where(o => o.Takim == "A").ToList();
+    var takimB = Model.Oyuncular.Where(o => o.Takim == "B").ToList();
+}
+
+<div class="container mt-4">
+    <div class="content-box">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>
+                <i class="fas fa-users-cog"></i> Kadro Planlama
+                @if (!isOwner)
+                {
+                    <span class="badge bg-secondary fs-6">İzleme Modu</span>
+                }
+            </h2>
+            <a asp-action="Index" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Dön</a>
+        </div>
+
+        @if (TempData["BasariMesaji"] != null)
+        {
+            <div class="alert alert-success shadow-sm">@TempData["BasariMesaji"]</div>
+        }
+        @if (TempData["HataMesaji"] != null)
+        {
+            <div class="alert alert-danger shadow-sm">@TempData["HataMesaji"]</div>
+        }
+
+        <div class="card mb-3 border-warning shadow-sm">
+            <div class="card-header bg-warning text-dark d-flex justify-content-between align-items-center">
+                <h5 class="mb-0"><i class="fas fa-user-clock"></i> Havuz (Takımsızlar)</h5>
+                <span class="badge bg-dark">@havuz.Count Oyuncu</span>
+            </div>
+            <div class="card-body">
+                @if (havuz.Any())
+                {
+                    <div class="d-flex flex-wrap gap-2">
+                        @foreach (var o in havuz)
+                        {
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-outline-dark btn-sm">
+                                    <a asp-controller="Profil" asp-action="Detay" asp-route-id="@o.KullaniciId" class="text-decoration-none text-dark fw-bold">@o.AdSoyad</a>
+                                    <small class="ms-1 text-muted">(@o.Mevki - @(o.YetenekPuani ?? 0) P)</small>
+                                </button>
+                                @if (isOwner)
+                                {
+                                    <form asp-action="OyuncuCikar" method="post" class="btn-group">
+                                        <input type="hidden" name="rezervasyonId" value="@Model.RezervasyonId" />
+                                        <input type="hidden" name="kullaniciId" value="@o.KullaniciId" />
+                                        <button type="submit" class="btn btn-dark btn-sm" onclick="return confirm('Çıkarmak istediğine emin misin?')"><i class="fas fa-times"></i></button>
+                                    </form>
+                                }
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted mb-0 small">Havuz boş.</p>
+                }
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <div class="card border-danger h-100 shadow-sm">
+                    <div class="card-header bg-danger text-white d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">🔴 A Takımı</h5>
+                        <span class="badge bg-light text-danger">Güç: @takimA.Sum(x => x.YetenekPuani ?? 0)</span>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        @if (takimA.Any())
+                        {
+                            foreach (var o in takimA)
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <span>
+                                        <a asp-controller="Profil" asp-action="Detay" asp-route-id="@o.KullaniciId" class="text-decoration-none text-dark fw-bold">@o.AdSoyad</a>
+                                        <small class="text-muted ms-1">(@o.Mevki)</small>
+                                    </span>
+                                </li>
+                            }
+                        }
+                        else
+                        {
+                            <li class="list-group-item text-center text-muted">Oyuncu yok.</li>
+                        }
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="card border-primary h-100 shadow-sm">
+                    <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">🔵 B Takımı</h5>
+                        <span class="badge bg-light text-primary">Güç: @takimB.Sum(x => x.YetenekPuani ?? 0)</span>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        @if (takimB.Any())
+                        {
+                            foreach (var o in takimB)
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <span>
+                                        <a asp-controller="Profil" asp-action="Detay" asp-route-id="@o.KullaniciId" class="text-decoration-none text-dark fw-bold">@o.AdSoyad</a>
+                                        <small class="text-muted ms-1">(@o.Mevki)</small>
+                                    </span>
+                                </li>
+                            }
+                        }
+                        else
+                        {
+                            <li class="list-group-item text-center text-muted">Oyuncu yok.</li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        @if (isOwner)
+        {
+            @if (Model.Oyuncular.Count >= 2)
+            {
+                <div class="d-grid gap-2 mb-4">
+                    <form asp-action="OtomatikTakimKur" method="post">
+                        <input type="hidden" name="rezervasyonId" value="@Model.RezervasyonId" />
+                        <button type="submit" class="btn btn-warning btn-lg w-100 shadow-sm fw-bold text-dark border-2 border-dark">
+                            <i class="fas fa-magic"></i>Takımları Otomatik Kur 
+                        </button>
+                    </form>
+                </div>
+            }
+
+            <div class="row mt-3">
+                <div class="col-md-7 mb-3">
+                    <div class="card shadow-sm border-info h-100">
+                        <div class="card-header bg-info text-dark"><h5 class="mb-0">Davet Gönder</h5></div>
+                        <div class="card-body">
+                            <form asp-action="DavetGonder" method="post" class="row g-2 align-items-end">
+                                <input type="hidden" asp-for="RezervasyonId" />
+                                <div class="col-md-8">
+                                    <select asp-for="EklenecekEmail" class="form-select" required>
+                                        <option value="">-- Arkadaşını Seç --</option>
+                                        @foreach (var user in Model.TumKullanicilar)
+                                        {
+                                            <option value="@user.email">@user.ad_soyad (@user.mevki)</option>
+                                        }
+                                    </select>
+                                </div>
+                                <div class="col-md-4"><button type="submit" class="btn btn-info w-100 fw-bold">Gönder</button></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 mb-3">
+                    <div class="card shadow-sm border-secondary h-100">
+                        <div class="card-header bg-secondary text-white"><h5 class="mb-0">Bekleyenler (@Model.BekleyenDavetler.Count)</h5></div>
+                        <ul class="list-group list-group-flush" style="max-height: 150px; overflow-y: auto;">
+                            @if (Model.BekleyenDavetler.Any())
+                            {
+                                foreach (var davet in Model.BekleyenDavetler)
+                                {
+                                    <li class="list-group-item">@davet.AliciAdSoyad <small class="text-muted float-end">Bekliyor</small></li>
+                                }
+                            }
+                            else
+                            {
+                                <li class="list-group-item text-center text-muted small">Bekleyen yok.</li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <hr class="my-5" />
+
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="card shadow border-0">
+                    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0"><i class="fas fa-comments"></i> Maç Sohbeti</h5>
+                        <small class="text-white-50">Takım arkadaşlarınla konuş</small>
+                    </div>
+
+                    <div class="card-body bg-light" id="chat-box" style="height: 400px; overflow-y: auto; padding: 20px;">
+                        <div class="text-center text-muted mt-5">
+                            <i class="fas fa-spinner fa-spin fa-2x"></i><br />Sohbet yükleniyor...
+                        </div>
+                    </div>
+
+                    <div class="card-footer bg-white">
+                        <form id="chat-form" class="d-flex gap-2">
+                            <input type="text" id="txtMesaj" class="form-control" placeholder="Bir şeyler yaz..." autocomplete="off" required />
+                            <button type="submit" class="btn btn-primary px-4"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    /* CSS: Sohbet Görünümü */
+    .message-row {
+        display: flex;
+        margin-bottom: 15px;
+        align-items: flex-end;
+        width: 100%;
+    }
+
+    .profile-pic-container {
+        width: 35px;
+        height: 35px;
+        flex-shrink: 0;
+        margin-bottom: 2px;
+    }
+
+    .profile-pic {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid #ccc;
+    }
+
+    .profile-initial {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: #6c757d;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 0.9rem;
+        border: 2px solid #fff;
+    }
+
+    .message-bubble {
+        max-width: 75%;
+        padding: 10px 15px;
+        border-radius: 15px;
+        position: relative;
+        font-size: 0.95rem;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* BENİM Mesajım */
+    .message-row.mine {
+        flex-direction: row-reverse;
+    }
+
+        .message-row.mine .profile-pic-container {
+            margin-left: 10px;
+        }
+
+        .message-row.mine .message-bubble {
+            background-color: #0d6efd;
+            color: white;
+            border-bottom-right-radius: 2px;
+        }
+
+        .message-row.mine .message-time {
+            color: #e0e0e0;
+            text-align: right;
+        }
+
+    /* BAŞKASININ Mesajı */
+    .message-row.others {
+        flex-direction: row;
+    }
+
+        .message-row.others .profile-pic-container {
+            margin-right: 10px;
+        }
+
+        .message-row.others .message-bubble {
+            background-color: #ffffff;
+            color: #000;
+            border-bottom-left-radius: 2px;
+            border: 1px solid #e0e0e0;
+        }
+
+    .sender-name {
+        font-size: 0.75rem;
+        font-weight: bold;
+        margin-bottom: 3px;
+        color: #d63384;
+    }
+
+    .message-time {
+        font-size: 0.65rem;
+        color: #666;
+        margin-top: 4px;
+        align-self: flex-end;
+    }
+</style>
+
+<script>
+    var rezervasyonId = @Model.RezervasyonId;
+    var chatBox = document.getElementById("chat-box");
+
+    document.addEventListener("DOMContentLoaded", function () {
+        loadChat();
+        setInterval(loadChat, 3000);
+
+        document.getElementById("chat-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            sendMessage();
+        });
+    });
+
+    function loadChat() {
+        fetch('/Rezervasyon/SohbetGetir?rezervasyonId=' + rezervasyonId)
+            .then(response => response.json())
+            .then(data => {
+                if (data.length === 0 && chatBox.innerHTML.includes("fa-spinner")) {
+                    chatBox.innerHTML = '<div class="text-center text-muted mt-5">Henüz mesaj yok. İlk mesajı sen yaz! 👋</div>';
+                    return;
+                }
+                renderMessages(data);
+            });
+    }
+
+    function renderMessages(messages) {
+        var html = "";
+        messages.forEach(msg => {
+            var rowClass = msg.benimMesajimMi ? "mine" : "others";
+
+            // Profil Resmi HTML Oluşturma
+            var imgHtml = "";
+            if (msg.profilResmi && msg.profilResmi !== "null" && msg.profilResmi.trim() !== "") {
+                // Resim var
+                imgHtml = `<div class="profile-pic-container">
+                                <img src="${msg.profilResmi}" class="profile-pic" alt="P"
+                                onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\\'profile-initial\\'>?</div>';">
+                           </div>`;
+            } else {
+                // Resim yok -> Harf
+                var init = msg.gonderenAd ? msg.gonderenAd.charAt(0).toUpperCase() : "?";
+                imgHtml = `<div class="profile-pic-container"><div class="profile-initial">${init}</div></div>`;
+            }
+
+            var nameHtml = !msg.benimMesajimMi ? `<span class="sender-name">${msg.gonderenAd}</span>` : "";
+
+            html += `
+                <div class="message-row ${rowClass}">
+                    ${imgHtml}
+                    <div class="message-bubble">
+                        ${nameHtml}
+                        <span>${msg.mesaj}</span>
+                        <span class="message-time">${msg.tarihSaat}</span>
+                    </div>
+                </div>`;
+        });
+
+        // HTML değişmişse güncelle (titremeyi azaltır)
+        if (chatBox.innerHTML.length !== html.length || chatBox.innerHTML.includes("spinner")) {
+             chatBox.innerHTML = html;
+             chatBox.scrollTop = chatBox.scrollHeight;
+        }
+    }
+
+    function sendMessage() {
+        var input = document.getElementById("txtMesaj");
+        var mesaj = input.value;
+        if (!mesaj.trim()) return;
+
+        var formData = new FormData();
+        formData.append("rezervasyonId", rezervasyonId);
+        formData.append("mesaj", mesaj);
+
+        fetch('/Rezervasyon/SohbetGonder', { method: 'POST', body: formData })
+        .then(response => response.json())
+        .then(data => {
+            if (data.basarili) {
+                input.value = "";
+                loadChat();
+                setTimeout(() => chatBox.scrollTop = chatBox.scrollHeight, 100);
+            } else {
+                alert("Hata: " + data.hata);
+            }
+        });
+    }
+</script>

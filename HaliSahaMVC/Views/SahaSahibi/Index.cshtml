@@ -1,0 +1,138 @@
+﻿@model HaliSahaMVC.Models.SahaSahibiDashboardViewModel
+@using System.Globalization
+
+@{
+    ViewData["Title"] = "Saha Sahibi Paneli";
+}
+
+<div class="content-box">
+    <h1><i class="fas fa-tachometer-alt"></i> Saha Sahibi Paneli</h1>
+    <p>
+        Hoş geldiniz! Burası sizin yönetim merkeziniz.
+    </p>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-8">
+            <h4><i class="fas fa-calendar-day"></i> Bugünün Takvimi</h4>
+
+            @if (Model.BugunkuRezervasyonlar != null && Model.BugunkuRezervasyonlar.Any())
+            {
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Saat</th>
+                            <th>Saha Adı</th>
+                            <th>Müşteri Adı</th>
+                            <th>Durum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var rez in Model.BugunkuRezervasyonlar)
+                        {
+                            <tr>
+                                <td>
+                                    @rez.baslangic_saat.ToString(@"hh\:mm") - @rez.bitis_saat.ToString(@"hh\:mm")
+                                </td>
+                                <td>
+                                    @(rez.Saha != null ? rez.Saha.saha_adi : "Saha Bilgisi Yok")
+                                </td>
+
+                                <td>
+                                    @if (rez.Kullanıcı != null)
+                                    {
+                                        <span class="fw-bold">@rez.Kullanıcı.ad_soyad</span>
+                                    }
+                                    else if (!string.IsNullOrEmpty(rez.misafir_adı))
+                                    {
+                                        <span class="text-muted fst-italic">@rez.misafir_adı (Misafir)</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-danger">-</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (rez.durum?.ToLower() == "onaylandi")
+                                    {
+                                        <span class="badge bg-success">Onaylandı</span>
+                                    }
+                                    else if (rez.durum?.ToLower() == "beklemede")
+                                    {
+                                        <span class="badge bg-warning text-dark">Beklemede</span>
+                                    }
+                                    else if (rez.durum?.ToLower() == "reddedildi")
+                                    {
+                                        <span class="badge bg-danger">Reddedildi</span>
+                                    }
+                                    else if (rez.durum?.ToLower() == "iptal")
+                                    {
+                                        <span class="badge bg-secondary">İptal</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-light text-dark">@rez.durum</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    Bugün için planlanmış bir rezervasyon bulunmamaktadır.
+                </div>
+            }
+        </div>
+
+        <div class="col-md-4">
+            <h4><i class="fas fa-chart-pie"></i> Hızlı İstatistikler</h4>
+
+            @if (Model.Istatistikler != null)
+            {
+                <ul class="list-group">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Bugünkü Toplam Kazanç
+                        <span class="badge bg-success rounded-pill fs-6">
+                            @Model.Istatistikler.BugunkuToplamKazanc.ToString("C", new CultureInfo("tr-TR"))
+                        </span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Onaylanan Rezervasyonlar
+                        <span class="badge bg-success rounded-pill">
+                            @Model.Istatistikler.OnaylananRezervasyonSayisi
+                        </span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Onay Bekleyenler
+                        <span class="badge bg-warning text-dark rounded-pill">
+                            @Model.Istatistikler.BekleyenRezervasyonSayisi
+                        </span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Reddedilenler
+                        <span class="badge bg-danger rounded-pill">
+                            @Model.Istatistikler.ReddedilenRezervasyonSayisi
+                        </span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        İptal Edilenler
+                        <span class="badge bg-secondary rounded-pill">
+                            @Model.Istatistikler.IptalEdilenRezervasyonSayisi
+                        </span>
+                    </li>
+                </ul>
+            }
+            else
+            {
+                <div class="alert alert-warning">İstatistik verisi yüklenemedi.</div>
+            }
+        </div>
+    </div>
+</div>
