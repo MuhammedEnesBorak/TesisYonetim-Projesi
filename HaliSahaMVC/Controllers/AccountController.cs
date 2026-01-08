@@ -11,7 +11,7 @@ using System.Net.Http.Json;
 using System.Security.Claims;
 using System.Text.Json;
 using System.Threading.Tasks;
-using System.Net; // Hata kodlarını yakalamak için eklendi
+using System.Net; 
 
 namespace HaliSahaMVC.Controllers
 {
@@ -24,26 +24,23 @@ namespace HaliSahaMVC.Controllers
             _httpClientFactory = httpClientFactory;
         }
 
-        // --- YENİ EKLENEN KAYIT FORMU (GET) ---
+        // KAYIT FORMU (GET)
         [HttpGet]
         public IActionResult Register()
         {
             return View();
         }
 
-        // --- YENİ EKLENEN KAYIT FORMU (POST) ---
+        // KAYIT FORMU (POST)
         [HttpPost]
         public async Task<IActionResult> Register(RegisterViewModel model)
         {
             if (!ModelState.IsValid)
             {
-                // Formda doğrulama hatası varsa (örn: şifreler eşleşmiyor)
-                // formu hatalarla birlikte tekrar göster
+    
                 return View(model);
             }
 
-            // API'nin beklediği 'RegisterApiModel' formatında bir nesne oluştur
-            // Not: 'rol' GÖNDERMİYORUZ. API rolü 'musteri' olarak atayacak.
             var apiRequest = new
             {
                 AdSoyad = model.AdSoyad,
@@ -54,22 +51,19 @@ namespace HaliSahaMVC.Controllers
 
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
 
-            // API'mizdeki yeni güvenli endpoint'i (register) çağır
             var response = await client.PostAsJsonAsync("/api/Kullanıcılar/register", apiRequest);
 
             if (response.IsSuccessStatusCode)
             {
-                // Kayıt başarılı
                 TempData["BasariMesaji"] = "Kaydınız başarıyla oluşturuldu. Lütfen giriş yapın.";
                 return RedirectToAction("Login");
             }
             else
             {
-                // API'den bir hata döndü
+              
                 if (response.StatusCode == HttpStatusCode.BadRequest)
                 {
-                    // API'den gelen hatayı (örn: "Bu e-posta adresi zaten kullanılıyor.")
-                    // okuyup kullanıcıya göster
+
                     var hataMesaji = await response.Content.ReadAsStringAsync();
                     ModelState.AddModelError(string.Empty, hataMesaji);
                 }
@@ -82,8 +76,7 @@ namespace HaliSahaMVC.Controllers
             }
         }
 
-
-        // --- MEVCUT GİRİŞ METOTLARI ---
+        // MEVCUT GİRİŞ METOTLARI
         [HttpGet]
         public IActionResult Login(string returnUrl = "/")
         {

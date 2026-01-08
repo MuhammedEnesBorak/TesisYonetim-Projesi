@@ -26,7 +26,7 @@ namespace HaliSahaMVC.Controllers
             _jsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         }
 
-        // 1. GELEN KUTUSU (INDEX)
+        // GELEN KUTUSU (INDEX)
         public async Task<IActionResult> Index()
         {
             var userId = User.FindFirstValue("UserId");
@@ -45,7 +45,7 @@ namespace HaliSahaMVC.Controllers
             return View(davetler);
         }
 
-        // 2. CEVAP VER
+        // CEVAP VER
         [HttpPost]
         public async Task<IActionResult> Cevapla(int davetId, string cevap)
         {
@@ -67,7 +67,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("Index");
         }
 
-        // *** YENİ: AJAX İLE BİLDİRİM SAYISINI GETİR ***
+        // AJAX İLE BİLDİRİM SAYISINI GETİR
         [HttpGet]
         public async Task<JsonResult> GetBekleyenSayisi()
         {

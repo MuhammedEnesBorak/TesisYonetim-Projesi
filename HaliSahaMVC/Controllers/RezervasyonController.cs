@@ -28,7 +28,7 @@ namespace HaliSahaMVC.Controllers
             _jsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         }
 
-        // 1. INDEX (LİSTELEME)
+        // INDEX (LİSTELEME)
         public async Task<IActionResult> Index()
         {
             var userId = User.FindFirstValue("UserId");
@@ -52,7 +52,7 @@ namespace HaliSahaMVC.Controllers
             return View(rezervasyonlar);
         }
 
-        // 2. YENİ REZERVASYON
+        // YENİ REZERVASYON
         [HttpGet]
         public async Task<IActionResult> Yeni(int sahaId, string? tarihStr)
         {
@@ -85,7 +85,7 @@ namespace HaliSahaMVC.Controllers
             return View(new RezervasyonYapViewModel { Saha = saha, SecilenTarih = secilenTarih, SaatDilimleri = saatDilimleri });
         }
 
-        // 3. KAYDET
+        // KAYDET
         [HttpPost]
         public async Task<IActionResult> Kaydet(int sahaId, DateTime tarih, TimeSpan saat)
         {
@@ -120,7 +120,7 @@ namespace HaliSahaMVC.Controllers
             }
         }
 
-        // 4. İPTAL ET
+        // İPTAL ET
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> IptalEt(int rezId)
@@ -135,7 +135,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("Index");
         }
 
-        // 5. MAÇ KADROSU (GET)
+        // MAÇ KADROSU (GET)
         [HttpGet]
         public async Task<IActionResult> MacKadrosu(int id)
         {
@@ -148,37 +148,32 @@ namespace HaliSahaMVC.Controllers
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
-            // A. Rezervasyon Detayı
+            // Rezervasyon Detayı
             var rezResponse = await client.GetAsync($"{apiBaseUrl}/api/Rezervasyonlar/{id}");
             if (!rezResponse.IsSuccessStatusCode) return NotFound("Rezervasyon bulunamadı.");
             var rezervasyon = JsonSerializer.Deserialize<Rezervasyon>(await rezResponse.Content.ReadAsStringAsync(), _jsonOptions);
 
-            // B. Mevcut Kadro
+            // Mevcut Kadro
             var kadroResponse = await client.GetAsync($"{apiBaseUrl}/api/MacOyunculari/liste/{id}");
             var mevcutOyuncular = new List<KadroOyuncusu>();
             if (kadroResponse.IsSuccessStatusCode)
                 mevcutOyuncular = JsonSerializer.Deserialize<List<KadroOyuncusu>>(await kadroResponse.Content.ReadAsStringAsync(), _jsonOptions);
 
-            // C. Bekleyen Davetler
+            // Bekleyen Davetler
             var davetResponse = await client.GetAsync($"{apiBaseUrl}/api/Davet/bekleyen/{id}");
             var bekleyenDavetler = new List<BekleyenDavetViewModel>();
             if (davetResponse.IsSuccessStatusCode)
                 bekleyenDavetler = JsonSerializer.Deserialize<List<BekleyenDavetViewModel>>(await davetResponse.Content.ReadAsStringAsync(), _jsonOptions);
 
-            // D. Dropdown İçin Kullanıcılar (DÜZELTİLDİ: Sadece 'musteriler' değil, TÜM KULLANICILAR çekiliyor)
-            // Eğer '/api/Kullanıcılar' endpoint'iniz varsa onu kullanın, yoksa '/api/Kullanıcılar/musteriler' kalsın ama
-            // veritabanındaki rol isimlerini kontrol edin.
-
-            // Biz burada garanti olsun diye TÜM kullanıcıları çekiyoruz:
             var usersResponse = await client.GetAsync($"{apiBaseUrl}/api/Kullanıcılar");
             var tumKullanicilar = new List<Kullanıcı>();
             if (usersResponse.IsSuccessStatusCode)
                 tumKullanicilar = JsonSerializer.Deserialize<List<Kullanıcı>>(await usersResponse.Content.ReadAsStringAsync(), _jsonOptions);
 
             var eklenebilecekler = tumKullanicilar
-                .Where(u => u.kullanıcı_id != currentUserId) // Kendimizi listeden çıkarıyoruz (Opsiyonel)
-                .Where(u => !mevcutOyuncular.Any(o => o.KullaniciId == u.kullanıcı_id)) // Zaten kadroda olanları çıkar
-                .Where(u => !bekleyenDavetler.Any(d => d.AliciEmail == u.email))        // Zaten davet edilenleri çıkar
+                .Where(u => u.kullanıcı_id != currentUserId) 
+                .Where(u => !mevcutOyuncular.Any(o => o.KullaniciId == u.kullanıcı_id)) 
+                .Where(u => !bekleyenDavetler.Any(d => d.AliciEmail == u.email))        
                 .OrderBy(u => u.ad_soyad).ToList();
 
             var model = new MacKadrosuViewModel
@@ -218,7 +213,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("MacKadrosu", new { id = model.RezervasyonId });
         }
 
-        // *** OTOMATİK TAKIM KURMA (YAPAY ZEKA) ***
+        // OTOMATİK TAKIM KURMA
         [HttpPost]
         public async Task<IActionResult> OtomatikTakimKur(int rezervasyonId)
         {
@@ -274,7 +269,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("MacKadrosu", new { id = rezervasyonId });
         }
 
-        // 6. PUANLAMA (GET)
+        // PUANLAMA (GET)
         [HttpGet]
         public async Task<IActionResult> Puanla(int id)
         {
@@ -318,7 +313,7 @@ namespace HaliSahaMVC.Controllers
             return View(new PuanlamaViewModel { RezervasyonId = id, Oyuncular = puanlanacaklarListesi });
         }
 
-        // 7. PUANLAMA (POST)
+        // PUANLAMA (POST)
         [HttpPost]
         public async Task<IActionResult> Puanla(PuanlamaViewModel model)
         {
@@ -345,7 +340,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("Index");
         }
 
-        // 8. SOHBET SİSTEMİ
+        // SOHBET SİSTEMİ
         [HttpGet]
         public async Task<JsonResult> SohbetGetir(int rezervasyonId)
         {

@@ -21,13 +21,13 @@ namespace HaliSahaMVC.Controllers
             _jsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         }
 
-        // 1. DASHBOARD
+        // DASHBOARD
         public IActionResult Index()
         {
             return View();
         }
 
-        // 2. KULLANICI YÖNETİMİ (LİSTELEME)
+        // KULLANICI YÖNETİMİ (LİSTELEME)
         [HttpGet]
         public async Task<IActionResult> Kullanicilar()
         {
@@ -51,7 +51,7 @@ namespace HaliSahaMVC.Controllers
             return View(kullanicilar);
         }
 
-        // 3. ROL DEĞİŞTİRME
+        // ROL DEĞİŞTİRME
         [HttpPost]
         public async Task<IActionResult> RolDegistir(int kullaniciId, string yeniRol)
         {
@@ -84,7 +84,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("Kullanicilar");
         }
 
-        // 4. *** YENİ: TÜM SAHALARI LİSTELEME ***
+        // TÜM SAHALARI LİSTELEME 
         [HttpGet]
         public async Task<IActionResult> Sahalar()
         {
@@ -93,7 +93,6 @@ namespace HaliSahaMVC.Controllers
 
             try
             {
-                // API'deki GetSahalar metodunu çağır (Filtresiz, hepsi gelir)
                 var response = await client.GetAsync("api/Sahalar");
                 if (response.IsSuccessStatusCode)
                 {
@@ -109,7 +108,7 @@ namespace HaliSahaMVC.Controllers
             return View(sahalar);
         }
 
-        // 5. *** YENİ: SAHA SİLME (Sistemden Kaldırma) ***
+        // SAHA SİLME
         [HttpPost]
         public async Task<IActionResult> SahaSil(int id)
         {
@@ -119,7 +118,6 @@ namespace HaliSahaMVC.Controllers
 
             try
             {
-                // API'deki DeleteSaha metodunu çağır
                 var response = await client.DeleteAsync($"api/Sahalar/{id}");
 
                 if (response.IsSuccessStatusCode)

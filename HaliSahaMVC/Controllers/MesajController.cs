@@ -25,7 +25,7 @@ namespace HaliSahaMVC.Controllers
             _jsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         }
 
-        // 1. MESAJ SAYFASI (VIEW)
+        // MESAJ SAYFASI
         public IActionResult Index(int? aliciId)
         {
             var userId = User.FindFirstValue("UserId");
@@ -41,7 +41,7 @@ namespace HaliSahaMVC.Controllers
             return View();
         }
 
-        // 2. SOL MENÜ: KONUŞULAN KİŞİLER
+        // SOL MENÜ: KONUŞULAN KİŞİLER
         [HttpGet]
         public async Task<JsonResult> GetKisiler()
         {
@@ -58,7 +58,7 @@ namespace HaliSahaMVC.Controllers
             return Json(new List<object>());
         }
 
-        // 3. SAĞ TARAF: SOHBET GEÇMİŞİ
+        // SAĞ TARAF: SOHBET GEÇMİŞİ
         [HttpGet]
         public async Task<JsonResult> GetSohbet(int digerUserId)
         {
@@ -75,7 +75,7 @@ namespace HaliSahaMVC.Controllers
             return Json(new List<object>());
         }
 
-        // 4. MESAJ GÖNDER
+        // MESAJ GÖNDER
         [HttpPost]
         public async Task<JsonResult> Gonder(int aliciId, string mesaj)
         {
@@ -94,7 +94,7 @@ namespace HaliSahaMVC.Controllers
             return Json(new { basarili = response.IsSuccessStatusCode });
         }
 
-        // 5. KULLANICI ARAMA (DÜZELTİLDİ: YENİ API'YE BAĞLANDI)
+        // KULLANICI ARAMA
         [HttpGet]
         public async Task<JsonResult> KullaniciAra(string term)
         {
@@ -103,8 +103,6 @@ namespace HaliSahaMVC.Controllers
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
-            // ESKİ HATALI KOD: api/Kullanıcılar/musteriler (Sadece Oyuncuları getiriyordu)
-            // YENİ DOĞRU KOD: api/OzelMesaj/ara (Herkesi getiriyor)
             var response = await client.GetAsync($"{apiBaseUrl}/api/OzelMesaj/ara?term={term}");
 
             if (response.IsSuccessStatusCode)

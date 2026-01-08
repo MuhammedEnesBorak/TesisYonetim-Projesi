@@ -29,9 +29,7 @@ namespace HaliSahaMVC.Controllers
             _jsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         }
 
-        // ========================================================
-        // 1. PROFİLİM (INDEX) - KENDİ PROFİLİN
-        // ========================================================
+        // PROFİLİM
         public async Task<IActionResult> Index()
         {
             var user = await GetCurrentUserAsync();
@@ -40,24 +38,23 @@ namespace HaliSahaMVC.Controllers
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
-            // A) Takipçi Sayısı (Beni takip edenler)
+            // Takipçi Sayısı (Beni takip edenler)
             var responseSayi = await client.GetAsync($"{apiBaseUrl}/api/Takip/sayi/{user.kullanıcı_id}");
             ViewBag.TakipciSayisi = responseSayi.IsSuccessStatusCode ? await responseSayi.Content.ReadAsStringAsync() : "0";
 
-            // B) Maç Sayısı
+            // Maç Sayısı
             var responseMac = await client.GetAsync($"{apiBaseUrl}/api/Kullanıcılar/mac-sayisi/{user.kullanıcı_id}");
             ViewBag.MacSayisi = responseMac.IsSuccessStatusCode ? await responseMac.Content.ReadAsStringAsync() : "0";
 
-            // C) Takip Edilen Sayısı (Benim takip ettiklerim)
+            // Takip Edilen Sayısı (Benim takip ettiklerim)
             int takipEdilenSayisi = 0;
             try
             {
-                // API'den listeyi çekip sayıyoruz (Kesin çözüm)
                 var responseTakipEdilen = await client.GetAsync($"{apiBaseUrl}/api/Takip/takip-ettiklerim/{user.kullanıcı_id}");
                 if (responseTakipEdilen.IsSuccessStatusCode)
                 {
                     var json = await responseTakipEdilen.Content.ReadAsStringAsync();
-                    var liste = JsonSerializer.Deserialize<List<object>>(json); // Sadece sayı lazım olduğu için object listesi yeterli
+                    var liste = JsonSerializer.Deserialize<List<object>>(json); 
                     takipEdilenSayisi = liste?.Count ?? 0;
                 }
             }
@@ -70,9 +67,7 @@ namespace HaliSahaMVC.Controllers
             return View(user);
         }
 
-        // ========================================================
-        // 2. PROFİL DÜZENLEME (GET)
-        // ========================================================
+        //  PROFİL DÜZENLEME (GET)
         [HttpGet]
         public async Task<IActionResult> Duzenle()
         {
@@ -81,9 +76,7 @@ namespace HaliSahaMVC.Controllers
             return RedirectToAction("Index");
         }
 
-        // ========================================================
-        // 3. PROFİL DÜZENLEME (POST)
-        // ========================================================
+        // PROFİL DÜZENLEME (POST)
         [HttpPost]
         public async Task<IActionResult> Duzenle(Kullanıcı model, IFormFile? resimDosyasi)
         {
@@ -91,7 +84,6 @@ namespace HaliSahaMVC.Controllers
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
-            // Resim Yükleme İşlemi
             if (resimDosyasi != null && resimDosyasi.Length > 0)
             {
                 var uzanti = Path.GetExtension(resimDosyasi.FileName);
@@ -105,7 +97,6 @@ namespace HaliSahaMVC.Controllers
                 {
                     await resimDosyasi.CopyToAsync(stream);
                 }
-                // Veritabanına kaydedilecek yol
                 model.profil_resmi = "/img/profil/" + dosyaAdi;
             }
 
@@ -122,21 +113,17 @@ namespace HaliSahaMVC.Controllers
             return View(model);
         }
 
-        // ========================================================
-        // 4. BAŞKASININ PROFİLİ (DETAY)
-        // ========================================================
+        // BAŞKASININ PROFİLİ (DETAY)
         [HttpGet]
         public async Task<IActionResult> Detay(int id)
         {
             var currentUserId = int.Parse(User.FindFirstValue("UserId"));
 
-            // Eğer kendi profilime tıkladıysam Index'e git
             if (id == currentUserId) return RedirectToAction("Index");
 
             var client = _httpClientFactory.CreateClient("HaliSahaApi");
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
-            // Hedef Kullanıcı Bilgilerini Çek
             Kullanıcı hedefKullanici = null;
             var responseUser = await client.GetAsync($"{apiBaseUrl}/api/Kullanıcılar/{id}");
             if (responseUser.IsSuccessStatusCode)
@@ -147,7 +134,6 @@ namespace HaliSahaMVC.Controllers
 
             if (hedefKullanici == null) return NotFound("Kullanıcı bulunamadı.");
 
-            // Ben bu kişiyi takip ediyor muyum?
             bool takipEdiyorMuyum = false;
             var responseTakip = await client.GetAsync($"{apiBaseUrl}/api/Takip/durum/{currentUserId}/{id}");
             if (responseTakip.IsSuccessStatusCode)
@@ -160,17 +146,16 @@ namespace HaliSahaMVC.Controllers
                 }
             }
 
-            // --- Hedef Kullanıcının İstatistikleri ---
-
-            // A) Takipçi Sayısı
+            //Hedef Kullanıcının İstatistikleri
+            // Takipçi Sayısı
             var responseSayi = await client.GetAsync($"{apiBaseUrl}/api/Takip/sayi/{id}");
             ViewBag.HedefTakipciSayisi = responseSayi.IsSuccessStatusCode ? await responseSayi.Content.ReadAsStringAsync() : "0";
 
-            // B) Maç Sayısı
+            // Maç Sayısı
             var responseMac = await client.GetAsync($"{apiBaseUrl}/api/Kullanıcılar/mac-sayisi/{id}");
             ViewBag.HedefMacSayisi = responseMac.IsSuccessStatusCode ? await responseMac.Content.ReadAsStringAsync() : "0";
 
-            // C) Takip Edilen Sayısı
+            // Takip Edilen Sayısı
             int hedefTakipEdilenSayisi = 0;
             try
             {
@@ -191,11 +176,7 @@ namespace HaliSahaMVC.Controllers
             return View(hedefKullanici);
         }
 
-        // ========================================================
-        // 5. LİSTE METOTLARI (MODAL İÇİN AJAX)
-        // ========================================================
-
-        // Takipçileri Getir
+        // LİSTE METOTLARI
         [HttpGet]
         public async Task<IActionResult> TakipciListesiGetir(int userId)
         {
@@ -207,13 +188,11 @@ namespace HaliSahaMVC.Controllers
             {
                 var json = await response.Content.ReadAsStringAsync();
                 var liste = JsonSerializer.Deserialize<List<TakipciListesiDto>>(json, _jsonOptions);
-                // PartialView olarak dönüyoruz ki Modal içine basılsın
                 return PartialView("_KullaniciListesiPartial", liste);
             }
             return Content("<div class='text-center p-3 text-muted'>Liste alınamadı.</div>");
         }
 
-        // Takip Edilenleri Getir
         [HttpGet]
         public async Task<IActionResult> TakipEttiklerimListesiGetir(int userId)
         {
@@ -230,9 +209,7 @@ namespace HaliSahaMVC.Controllers
             return Content("<div class='text-center p-3 text-muted'>Liste alınamadı.</div>");
         }
 
-        // ========================================================
         // 6. TAKİP ET / BIRAK İŞLEMİ (AJAX)
-        // ========================================================
         [HttpPost]
         public async Task<JsonResult> TakipIslemi(int hedefId, bool takipEt)
         {
@@ -244,14 +221,13 @@ namespace HaliSahaMVC.Controllers
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl") ?? "https://localhost:7271";
 
             var model = new { TakipEdenId = userId, TakipEdilenId = hedefId };
-            string endpoint = takipEt ? "et" : "birak"; // API tarafındaki endpoint isimleri
+            string endpoint = takipEt ? "et" : "birak"; 
 
             var response = await client.PostAsJsonAsync($"{apiBaseUrl}/api/Takip/{endpoint}", model);
 
             return Json(new { basarili = response.IsSuccessStatusCode });
         }
 
-        // Yardımcı Metot: Şu anki kullanıcıyı getir
         private async Task<Kullanıcı> GetCurrentUserAsync()
         {
             var userId = User.FindFirstValue("UserId");

@@ -7,14 +7,13 @@ using HaliSahaMVC.Models;
 using System;
 using System.Text;
 using System.Linq;
-using Microsoft.Extensions.Configuration; // IConfiguration için
+using Microsoft.Extensions.Configuration; 
 
 namespace HaliSahaMVC.Controllers
 {
     public class SahalarController : Controller
     {
         private readonly IHttpClientFactory _httpClientFactory;
-        // API adresini okumak için eklendi
         private readonly IConfiguration _configuration;
 
         public SahalarController(IHttpClientFactory httpClientFactory, IConfiguration configuration)
@@ -25,13 +24,11 @@ namespace HaliSahaMVC.Controllers
 
         public async Task<IActionResult> Index(string? konum, string? siralama, string? arama)
         {
-            // appsettings.json'dan API adresini al
             var apiBaseUrl = _configuration.GetValue<string>("ApiBaseUrl");
 
-            // Eğer config'de yoksa varsayılan bir değer kullan (Güvenlik ağı)
             if (string.IsNullOrEmpty(apiBaseUrl)) apiBaseUrl = "https://localhost:7271";
 
-            var client = _httpClientFactory.CreateClient(); // İsimsiz client
+            var client = _httpClientFactory.CreateClient();
 
             var urlBuilder = new StringBuilder($"{apiBaseUrl}/api/Sahalar");
             var queryParams = new List<string>();
@@ -64,7 +61,6 @@ namespace HaliSahaMVC.Controllers
             }
             catch
             {
-                // API kapalıysa veya hata varsa boş liste ve hata mesajı göster
                 TempData["HataMesaji"] = "Sunucuya bağlanılamadı. Lütfen API projesinin çalıştığından emin olun.";
                 return View(new List<Saha>());
             }
