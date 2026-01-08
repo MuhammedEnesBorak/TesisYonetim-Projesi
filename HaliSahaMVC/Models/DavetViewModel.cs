@@ -9,7 +9,7 @@ namespace HaliSahaMVC.Models
         public string SahaAdi { get; set; }
         public string Tarih { get; set; }
         public string Saat { get; set; }
-        public string Durum { get; set; } // "Bekliyor", "Kabul", "Red"
+        public string Durum { get; set; } 
     }
 
     public class DavetCevapViewModel

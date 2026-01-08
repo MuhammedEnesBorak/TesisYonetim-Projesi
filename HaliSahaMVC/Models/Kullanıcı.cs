@@ -13,11 +13,9 @@
         public string? yan_mevki { get; set; }
         public int? yetenek_puani { get; set; }
 
-        // İstatistikler (EKLENDİ)
         public double? OrtalamaPuan { get; set; }
         public int? OySayisi { get; set; }
 
-        // Profil resmi
         public string? profil_resmi { get; set; }
     }
 }
