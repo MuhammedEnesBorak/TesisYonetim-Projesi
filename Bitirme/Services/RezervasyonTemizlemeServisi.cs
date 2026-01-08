@@ -20,7 +20,7 @@ namespace HaliSahaApi.Services
 
         protected override async Task ExecuteAsync(CancellationToken stoppingToken)
         {
-            // Servis uygulama çalıştığı sürece döngüde kalır
+           
             while (!stoppingToken.IsCancellationRequested)
             {
                 try
@@ -29,27 +29,23 @@ namespace HaliSahaApi.Services
                 }
                 catch (Exception ex)
                 {
-                    // Hata olursa servisin durmaması için logluyoruz
+                    
                     Console.WriteLine($"[RezervasyonTemizlemeServisi] Hata: {ex.Message}");
                 }
 
-                // Her 10 dakikada bir çalış (Süreyi ihtiyaca göre değiştirebilirsiniz)
                 await Task.Delay(TimeSpan.FromMinutes(10), stoppingToken);
             }
         }
 
         private async Task GecmisVerileriTemizle()
         {
-            // BackgroundService Singleton olduğu için DbContext'e erişmek adına Scope oluşturuyoruz
             using (var scope = _scopeFactory.CreateScope())
             {
                 var context = scope.ServiceProvider.GetRequiredService<AppDbContext>();
                 var suAn = DateTime.Now;
                 bool degisiklikVar = false;
 
-                // =============================================================
-                // 1. ADIM: Süresi Geçmiş ve Onaylanmamış Rezervasyonları İptal Et
-                // =============================================================
+                // Süresi Geçmiş ve Onaylanmamış Rezervasyonları İptal Et
                 var bekleyenRezervasyonlar = await context.Rezervasyonlar
                     .Where(r => r.durum == "beklemede")
                     .ToListAsync();
@@ -68,10 +64,7 @@ namespace HaliSahaApi.Services
                     }
                 }
 
-                // =============================================================
-                // 2. ADIM: Süresi Geçmiş Maçların Bekleyen Davetlerini Reddet
-                // (Böylece kullanıcıların kutusu eski davetlerle dolmaz)
-                // =============================================================
+                // ADIM: Süresi Geçmiş Maçların Bekleyen Davetlerini Reddet
                 var gecmisDavetler = await context.Davetler
                     .Include(d => d.Rezervasyon)
                     .Where(d => d.Durum == "Bekliyor")
@@ -84,7 +77,7 @@ namespace HaliSahaApi.Services
                         // Maçın bitiş zamanını hesapla
                         DateTime macBitisZamani = davet.Rezervasyon.tarih.Date.Add(davet.Rezervasyon.bitis_saat);
 
-                        // Eğer maç bitmişse, bu davetin bir anlamı kalmamıştır -> Otomatik Reddet
+                        // Eğer maç bitmişse, bu davetin bir anlamı kalmamıştır ->  Reddet
                         if (macBitisZamani < suAn)
                         {
                             davet.Durum = "Red";
@@ -101,9 +94,6 @@ namespace HaliSahaApi.Services
                     }
                 }
 
-                // =============================================================
-                // KAYDETME İŞLEMİ
-                // =============================================================
                 if (degisiklikVar)
                 {
                     await context.SaveChangesAsync();
