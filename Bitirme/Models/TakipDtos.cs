@@ -8,7 +8,7 @@
 
     public class TakipciListesiDto
     {
-        public int KullaniciId { get; set; } // Listelenen kişinin ID'si
+        public int KullaniciId { get; set; } 
         public string AdSoyad { get; set; }
         public string Mevki { get; set; }
     }
