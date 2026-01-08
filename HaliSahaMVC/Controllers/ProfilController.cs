@@ -209,7 +209,7 @@ namespace HaliSahaMVC.Controllers
             return Content("<div class='text-center p-3 text-muted'>Liste alınamadı.</div>");
         }
 
-        // 6. TAKİP ET / BIRAK İŞLEMİ (AJAX)
+        // TAKİP ET / BIRAK İŞLEMİ (AJAX)
         [HttpPost]
         public async Task<JsonResult> TakipIslemi(int hedefId, bool takipEt)
         {
