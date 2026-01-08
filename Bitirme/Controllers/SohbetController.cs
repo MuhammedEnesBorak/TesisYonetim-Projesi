@@ -19,7 +19,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. MESAJ GÖNDER
+        // MESAJ GÖNDER
         [HttpPost("gonder")]
         public async Task<IActionResult> MesajGonder([FromBody] MesajGonderDto model)
         {
@@ -37,7 +37,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { mesaj = "Gönderildi" });
         }
 
-        // 2. MESAJLARI GETİR
+        // MESAJLARI GETİR
         [HttpGet("liste/{rezervasyonId}")]
         public async Task<IActionResult> GetSohbet(int rezervasyonId, int userId)
         {

@@ -20,7 +20,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. MESAJ GÖNDER
+        // MESAJ GÖNDER
         [HttpPost("gonder")]
         public async Task<IActionResult> Gonder([FromBody] OzelMesajGonderDto model)
         {
@@ -39,7 +39,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { durum = "İletildi" });
         }
 
-        // 2. GEÇMİŞİ GETİR
+        // GEÇMİŞİ GETİR
         [HttpGet("gecmis/{userId1}/{userId2}")]
         public async Task<IActionResult> GetSohbetGecmisi(int userId1, int userId2)
         {
@@ -61,7 +61,7 @@ namespace HaliSahaApi.Controllers
             return Ok(mesajlar);
         }
 
-        // 3. MESAJ KUTUSU 
+        // MESAJ KUTUSU 
         [HttpGet("kutusu/{userId}")]
         public async Task<IActionResult> GetMesajKutusu(int userId)
         {
@@ -84,7 +84,7 @@ namespace HaliSahaApi.Controllers
             return Ok(kisiler);
         }
 
-        // 4. KULLANICI ARA
+        // KULLANICI ARA
         [HttpGet("ara")]
         public async Task<IActionResult> KullaniciAra(string term)
         {

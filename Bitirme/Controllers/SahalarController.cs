@@ -91,35 +91,34 @@ namespace HaliSahaApi.Controllers
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteSaha(int id)
         {
-            // 1. Sahayı bul
+            // Sahayı bul
             var saha = await _context.Sahalar.FindAsync(id);
             if (saha == null)
             {
                 return NotFound("Silinecek saha bulunamadı.");
             }
 
-            // Sahibin ID'sini sakla
             int sahaSahibiId = saha.kullanıcı_id;
 
-            // 2. Önce ilişkili rezervasyonları sil
+            // Önce ilişkili rezervasyonları sil
             var rezervasyonlar = _context.Rezervasyonlar.Where(r => r.saha_id == id);
             _context.Rezervasyonlar.RemoveRange(rezervasyonlar);
 
-            // 3. Sahayı sil
+            // Sahayı sil
             _context.Sahalar.Remove(saha);
             await _context.SaveChangesAsync(); 
 
-            // 4. OTOMATİK ROL KONTROLÜ
-            // Kullanıcının veritabanında kalan başka sahası var mı?
+            // OTOMATİK ROL KONTROLÜ
+            // Kullanıcının veritabanında kalan başka sahası var mı bak
             bool baskaSahasiVarMi = await _context.Sahalar.AnyAsync(s => s.kullanıcı_id == sahaSahibiId);
 
-            // Eğer hiç sahası kalmadıysa...
+            // Eğer hiç sahası kalmadıysa
             if (!baskaSahasiVarMi)
             {
                 // Kullanıcıyı bul
                 var kullanici = await _context.Kullanıcılar.FindAsync(sahaSahibiId);
 
-                // Eğer kullanıcı varsa ve şu an "saha sahibi" ise rolünü düşür
+                // Eğer kullanıcı varsa ve şu an "saha sahibi" ise rolünü değiştir
                 if (kullanici != null && kullanici.rol == "saha sahibi")
                 {
                     kullanici.rol = "musteri";

@@ -20,7 +20,7 @@ namespace HaliSahaApi.Controllers
         [HttpGet("ozet/{userId}")]
         public async Task<IActionResult> GetBildirimOzet(int userId)
         {
-            // 1. Bekleyen Davet Sayısı
+            // Bekleyen Davet Sayısı
             var davetSayisi = await _context.Davetler
                 .CountAsync(d => d.AliciId == userId && d.Durum == "beklemede");
             

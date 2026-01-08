@@ -25,7 +25,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. YENİ REZERVASYON
+        // YENİ REZERVASYON
         [HttpPost]
         public async Task<ActionResult<Rezervasyonlar>> PostRezervasyon(RezervasyonCreateModel model)
         {
@@ -65,8 +65,7 @@ namespace HaliSahaApi.Controllers
             _context.Rezervasyonlar.Add(yeniRezervasyon);
             await _context.SaveChangesAsync();
 
-            // *** YENİ: REZERVASYON SAHİBİNİ OTOMATİK OLARAK HAVUZA EKLE ***
-            // Sadece kullanıcı ID varsa ekle (Misafir girişi değilse)
+            // REZERVASYON SAHİBİNİ OTOMATİK OLARAK HAVUZA EKLE
             if (model.kullanıcı_id != null && model.kullanıcı_id > 0)
             {
                 var kurucuOyuncu = new MacOyuncusu
@@ -84,7 +83,7 @@ namespace HaliSahaApi.Controllers
             return CreatedAtAction(nameof(GetRezervasyon), new { id = yeniRezervasyon.rez_id }, yeniRezervasyon);
         }
 
-        // 2. MANUEL REZERVASYON
+        // MANUEL REZERVASYON
         [HttpPost("manuel")]
         public async Task<ActionResult<Rezervasyonlar>> PostManuelRezervasyon(RezervasyonCreateModel model)
         {
@@ -138,7 +137,7 @@ namespace HaliSahaApi.Controllers
             return Ok(yeniRezervasyon);
         }
 
-        // 3. TEK REZERVASYON DETAYI
+        // TEK REZERVASYON DETAYI
         [HttpGet("{id}")]
         public async Task<ActionResult<Rezervasyonlar>> GetRezervasyon(int id)
         {
@@ -152,17 +151,17 @@ namespace HaliSahaApi.Controllers
             return Ok(rezervasyon);
         }
 
-        // 4. KULLANICININ REZERVASYONLARI
+        // KULLANICININ REZERVASYONLARI
         [HttpGet("kullanici/{kullaniciId}")]
         public async Task<IActionResult> GetKullaniciRezervasyonlari(int kullaniciId)
         {
-            // A. Kendi oluşturdukları
+            // Kendi oluşturdukları
             var kendiRezervasyonlari = await _context.Rezervasyonlar
                 .Where(r => r.kullanıcı_id == kullaniciId)
                 .Include(r => r.Saha)
                 .ToListAsync();
 
-            // B. Kadrosunda oldukları (Davet edildikleri)
+            // Kadrosunda oldukları (Davet edildikleri)
             var kadrosundaOlduguRezervasyonlar = await _context.MacOyunculari
                 .Where(m => m.KullaniciId == kullaniciId)
                 .Include(m => m.Rezervasyon)
@@ -170,7 +169,7 @@ namespace HaliSahaApi.Controllers
                 .Select(m => m.Rezervasyon)
                 .ToListAsync();
 
-            // C. Birleştirme
+            // Birleştirme
             var tumRezervasyonlar = kendiRezervasyonlari
                 .Concat(kadrosundaOlduguRezervasyonlar)
                 .GroupBy(r => r.rez_id)
@@ -181,7 +180,7 @@ namespace HaliSahaApi.Controllers
             return Ok(tumRezervasyonlar);
         }
 
-        // 5. TARİHE GÖRE DOLU SAATLER
+        // TARİHE GÖRE DOLU SAATLER
         [HttpGet("saha/{sahaId}/tarih/{tarih}")]
         public async Task<IActionResult> GetSahaRezervasyonlariTariheGore(int sahaId, DateTime tarih)
         {
@@ -194,7 +193,7 @@ namespace HaliSahaApi.Controllers
             return Ok(rezervasyonlar);
         }
 
-        // 6. DASHBOARD (BUGÜN)
+        // DASHBOARD (BUGÜN)
         [HttpGet("sahasahibi/{sahaSahibiId}/bugun")]
         public async Task<IActionResult> GetSahaSahibiBugunkuRezervasyonlar(int sahaSahibiId)
         {
@@ -209,7 +208,7 @@ namespace HaliSahaApi.Controllers
             return Ok(rezervasyonlar);
         }
 
-        // 7. DASHBOARD (İSTATİSTİKLER)
+        // DASHBOARD (İSTATİSTİKLER)
         [HttpGet("sahasahibi/{sahaSahibiId}/bugun/istatistikler")]
         public async Task<IActionResult> GetSahaSahibiBugunkuIstatistikler(int sahaSahibiId)
         {
@@ -235,7 +234,7 @@ namespace HaliSahaApi.Controllers
             return Ok(istatistikler);
         }
 
-        // 8. SAHA SAHİBİ TÜM REZERVASYONLAR
+        // SAHA SAHİBİ TÜM REZERVASYONLAR
         [HttpGet("sahasahibi/{sahaSahibiId}/tum")]
         public async Task<IActionResult> GetSahaSahibiTumRezervasyonlar(int sahaSahibiId, [FromQuery] string? durum, [FromQuery] int? sahaId, [FromQuery] DateTime? tarih)
         {
@@ -252,7 +251,7 @@ namespace HaliSahaApi.Controllers
             return Ok(rezervasyonlar);
         }
 
-        // 9. DURUM GÜNCELLEME
+        // DURUM GÜNCELLEME
         [HttpPost("{id}/durum")]
         public async Task<IActionResult> UpdateRezervasyonDurum(int id, [FromBody] UpdateDurumRequest request)
         {
@@ -266,7 +265,7 @@ namespace HaliSahaApi.Controllers
             return Ok("Durum güncellendi.");
         }
 
-        // 10. REZERVASYON SİLME
+        // REZERVASYON SİLME
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteRezervasyon(int id)
         {

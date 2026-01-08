@@ -20,7 +20,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. DAVET GÖNDER
+        // DAVET GÖNDER
         [HttpPost("gonder")]
         public async Task<IActionResult> DavetGonder([FromBody] DavetGonderDto model)
         {
@@ -56,7 +56,7 @@ namespace HaliSahaApi.Controllers
             return Ok("Davet gönderildi.");
         }
 
-        // 2. GELEN DAVETLER
+        // GELEN DAVETLER
         [HttpGet("gelen/{userId}")]
         public async Task<IActionResult> GetGelenDavetler(int userId)
         {
@@ -81,7 +81,7 @@ namespace HaliSahaApi.Controllers
             return Ok(davetler);
         }
 
-        // 3. BEKLEYEN DAVETLER
+        // BEKLEYEN DAVETLER
         [HttpGet("bekleyen/{rezervasyonId}")]
         public async Task<IActionResult> GetBekleyenDavetler(int rezervasyonId)
         {
@@ -100,7 +100,7 @@ namespace HaliSahaApi.Controllers
             return Ok(davetler);
         }
 
-        // 4. BEKLEYEN DAVET SAYISI
+        // BEKLEYEN DAVET SAYISI
         [HttpGet("sayi/{userId}")]
         public async Task<IActionResult> GetBekleyenSayisi(int userId)
         {
@@ -113,7 +113,7 @@ namespace HaliSahaApi.Controllers
             return Ok(sayi);
         }
 
-        // 5. DAVET CEVAPLA
+        // DAVET CEVAPLA
         [HttpPost("cevapla")]
         public async Task<IActionResult> DavetCevapla([FromBody] DavetCevapDto model)
         {

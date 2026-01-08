@@ -38,7 +38,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. OYUNCU EKLE (Manuel Ekleme Durumu İçin)
+        // OYUNCU EKLE
         [HttpPost("ekle")]
         public async Task<IActionResult> OyuncuEkle([FromBody] OyuncuEkleDto model)
         {
@@ -64,7 +64,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { mesaj = "Oyuncu eklendi." });
         }
 
-        // 2. KADRO LİSTESİ GETİR
+        // KADRO LİSTESİ GETİR
         [HttpGet("liste/{rezervasyonId}")]
         public async Task<IActionResult> GetMacKadrosu(int rezervasyonId)
         {
@@ -85,7 +85,7 @@ namespace HaliSahaApi.Controllers
             return Ok(kadro);
         }
 
-        // 3. OYUNCU ÇIKAR
+        // OYUNCU ÇIKAR
         [HttpDelete("cikar")]
         public async Task<IActionResult> OyuncuCikar(int rezervasyonId, int kullaniciId)
         {
@@ -99,11 +99,11 @@ namespace HaliSahaApi.Controllers
             return NoContent();
         }
 
-        // 4. OTOMATİK TAKIM DENGELEME (ALGORİTMA)
+        // OTOMATİK TAKIM DENGELEME (ALGORİTMA)
         [HttpPost("dengele/{rezervasyonId}")]
         public async Task<IActionResult> TakimlariDengele(int rezervasyonId)
         {
-            // A. Tüm oyuncuları çek
+            // Tüm oyuncuları çek
             var oyuncular = await _context.MacOyunculari
                 .Include(m => m.Kullanici)
                 .Where(m => m.RezervasyonId == rezervasyonId)
@@ -111,11 +111,11 @@ namespace HaliSahaApi.Controllers
 
             if (oyuncular.Count < 2) return BadRequest("Takım kurmak için en az 2 oyuncu gerekli.");
 
-            // Listeleri sıfırla (Herkesi önce havuzdaymış gibi düşünelim)
+            // Listeleri sıfırla 
             var aTakimi = new List<MacOyuncusu>();
             var bTakimi = new List<MacOyuncusu>();
 
-            // B. KALECİLERİ AYIR (Ana Mevkisi veya Yan Mevkisi Kaleci Olanlar)
+            // KALECİLERİ AYIR 
             var kaleciler = oyuncular
                 .Where(o => o.Kullanici.mevki == "Kaleci" || o.Kullanici.yan_mevki == "Kaleci")
                 .OrderByDescending(o => o.Kullanici.yetenek_puani ?? 0)
@@ -124,14 +124,14 @@ namespace HaliSahaApi.Controllers
             // Kalecileri ana listeden çıkar
             var sahaOyunculari = oyuncular.Except(kaleciler).ToList();
 
-            // Kalecileri sırayla dağıt (Bir sana bir bana)
+            // Kalecileri sırayla dağıt 
             for (int i = 0; i < kaleciler.Count; i++)
             {
                 if (i % 2 == 0) aTakimi.Add(kaleciler[i]);
                 else bTakimi.Add(kaleciler[i]);
             }
 
-            // C. KALANLARI PUANA GÖRE DAĞIT (Greedy Balance - Dengeleme)
+            // KALANLARI PUANA GÖRE DAĞIT 
             var siraliOyuncular = sahaOyunculari
                 .OrderByDescending(o => o.Kullanici.yetenek_puani ?? 0)
                 .ToList();
@@ -155,7 +155,7 @@ namespace HaliSahaApi.Controllers
                 }
             }
 
-            // D. VERİTABANINI GÜNCELLE
+            // VERİTABANINI GÜNCELLE
             foreach (var o in aTakimi)
             {
                 o.Takim = "A";

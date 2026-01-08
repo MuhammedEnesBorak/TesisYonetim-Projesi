@@ -25,9 +25,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-// ... Diğer servis eklemeleri (DbContext, Swagger vb.) ...
 
-// *** YENİ: Arka Plan Servisini Ekle ***
+// Arka Plan Servisini Ekle
 builder.Services.AddHostedService<HaliSahaApi.Services.RezervasyonTemizlemeServisi>();
 
 var app = builder.Build();

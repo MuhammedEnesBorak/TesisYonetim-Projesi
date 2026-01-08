@@ -79,7 +79,7 @@ namespace HaliSahaApi.Controllers
             return Ok(existingUser);
         }
 
-        // POST: api/Kullanıcılar (MANUEL EKLEME)
+        // POST: api/Kullanıcılar 
         [HttpPost]
         public async Task<ActionResult<Kullanıcılar>> PostKullanıcı(Kullanıcılar kullanıcı)
         {
@@ -88,7 +88,7 @@ namespace HaliSahaApi.Controllers
             return CreatedAtAction("GetKullanıcı", new { id = kullanıcı.kullanıcı_id }, kullanıcı);
         }
 
-        // EKSİK OLAN LOGIN METODU
+        // LOGIN METODU
         [HttpPost("login")]
         public async Task<IActionResult> Login([FromBody] LoginDto loginDto)
         {
@@ -103,7 +103,7 @@ namespace HaliSahaApi.Controllers
             return Ok(user);
         }
 
-        // EKSİK OLAN REGISTER METODU
+        // REGISTER METODU
         [HttpPost("register")]
         public async Task<IActionResult> Register([FromBody] RegisterDto registerDto)
         {

@@ -20,7 +20,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. TAKİP ET
+        // TAKİP ET
         [HttpPost("et")]
         public async Task<IActionResult> TakipEt([FromBody] TakipIslemDto model)
         {
@@ -42,7 +42,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { mesaj = "Takip edildi." });
         }
 
-        // 2. TAKİBİ BIRAK
+        // TAKİBİ BIRAK
         [HttpPost("birak")]
         public async Task<IActionResult> TakibiBirak([FromBody] TakipIslemDto model)
         {
@@ -57,7 +57,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { mesaj = "Takip bırakıldı." });
         }
 
-        // 3. DURUM KONTROL
+        // DURUM KONTROL
         [HttpGet("durum/{edenId}/{edilenId}")]
         public async Task<IActionResult> TakipDurumu(int edenId, int edilenId)
         {
@@ -67,7 +67,7 @@ namespace HaliSahaApi.Controllers
             return Ok(new { takipEdiyor = takipEdiyorMu });
         }
 
-        // 4. TAKİPÇİ LİSTESİ
+        // TAKİPÇİ LİSTESİ
         [HttpGet("takipciler/{userId}")]
         public async Task<IActionResult> GetTakipciler(int userId)
         {
@@ -85,7 +85,7 @@ namespace HaliSahaApi.Controllers
             return Ok(takipciler);
         }
 
-        // 5. TAKİP ETTİKLERİM
+        // TAKİP ETTİKLERİM
         [HttpGet("takip-ettiklerim/{userId}")]
         public async Task<IActionResult> GetTakipEttiklerim(int userId)
         {
@@ -103,7 +103,7 @@ namespace HaliSahaApi.Controllers
             return Ok(ettiklerim);
         }
 
-        // 6. TAKİPÇİ SAYISI
+        // TAKİPÇİ SAYISI
         [HttpGet("sayi/{userId}")]
         public async Task<IActionResult> GetTakipciSayisi(int userId)
         {

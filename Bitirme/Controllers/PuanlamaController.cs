@@ -30,14 +30,13 @@ namespace HaliSahaApi.Controllers
         [HttpPost]
         public async Task<IActionResult> PuanVer([FromBody] PuanlamaDto model)
         {
-            // 1. KURAL: Kendine puan veremez
+            // Kendine puan vermeme
             if (model.OyVerenId == model.OyAlanId) return BadRequest("Kendinize puan veremezsiniz.");
 
-            // 2. KURAL: Puan aralığı
+            // Puan aralığı
             if (model.Puan < 1 || model.Puan > 10) return BadRequest("Puan 1-10 arasında olmalıdır.");
 
-            // 3. KURAL: TAKIM KONTROLÜ
-            // Oy veren ve oy alanın takım bilgilerini çekiyoruz
+            // TAKIM KONTROLÜ
             var oyVerenKayit = await _context.MacOyunculari
                 .FirstOrDefaultAsync(m => m.RezervasyonId == model.RezervasyonId && m.KullaniciId == model.OyVerenId);
 
@@ -49,13 +48,13 @@ namespace HaliSahaApi.Controllers
                 return BadRequest("Oyuncular bu maçta bulunamadı.");
             }
 
-            // TAKIMLAR AYNI MI?
+            // TAKIMLAR AYNI MI
             if (oyVerenKayit.Takim != oyAlanKayit.Takim)
             {
                 return BadRequest("Sadece kendi takımınızdaki arkadaşlara puan verebilirsiniz.");
             }
 
-            // 4. KURAL: Mükerrer oy
+            // Mükerrer oy
             bool zatenVerdi = await _context.Puanlamalar.AnyAsync(p =>
                 p.RezervasyonId == model.RezervasyonId &&
                 p.OyVerenId == model.OyVerenId &&
