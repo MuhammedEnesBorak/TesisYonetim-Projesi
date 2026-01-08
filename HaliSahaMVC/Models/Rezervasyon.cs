@@ -7,8 +7,6 @@ namespace HaliSahaMVC.Models
     {
         public int rez_id { get; set; }
 
-        // *** DÜZELTME 1: int? (Soru işareti eklendi) ***
-        // Artık .HasValue diyebiliriz
         public int? kullanıcı_id { get; set; }
 
         public int saha_id { get; set; }
@@ -17,8 +15,6 @@ namespace HaliSahaMVC.Models
         public TimeSpan bitis_saat { get; set; }
         public string durum { get; set; }
 
-        // *** DÜZELTME 2: Misafir Alanları Eklendi ***
-        // Artık @rez.misafir_adı diyebiliriz
         public string? misafir_adı { get; set; }
         public string? misafir_telefon { get; set; }
 

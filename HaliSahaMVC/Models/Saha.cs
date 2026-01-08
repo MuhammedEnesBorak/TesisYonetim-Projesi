@@ -13,8 +13,6 @@ namespace HaliSahaMVC.Models
         public int kapasite { get; set; }
         public string? aciklama { get; set; }
 
-        // *** DÜZELTME BURADA: Soru işareti (?) EKLENDİ ***
-        // Bu alanın form gönderilirken boş (null) olmasına izin vermeliyiz.
         public Kullanıcı? Kullanıcı { get; set; }
     }
 }

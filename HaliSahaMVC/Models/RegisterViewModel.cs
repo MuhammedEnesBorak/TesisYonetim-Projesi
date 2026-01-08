@@ -13,7 +13,6 @@ namespace HaliSahaMVC.Models
         [Display(Name = "E-posta")]
         public string Email { get; set; }
 
-        // *** GÜNCELLEME: '?' kaldırıldı ve [Required] eklendi ***
         [Required(ErrorMessage = "Telefon alanı zorunludur.")]
         [Display(Name = "Telefon Numarası")]
         public string Telefon { get; set; }
