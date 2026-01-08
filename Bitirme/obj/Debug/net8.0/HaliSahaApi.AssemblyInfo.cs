@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HaliSahaApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4760c9c537ebc50de4fa872688b65c87047d0b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("HaliSahaApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HaliSahaApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

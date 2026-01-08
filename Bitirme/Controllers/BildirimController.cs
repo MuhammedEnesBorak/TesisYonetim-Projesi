@@ -23,11 +23,7 @@ namespace HaliSahaApi.Controllers
             // 1. Bekleyen Davet Sayısı
             var davetSayisi = await _context.Davetler
                 .CountAsync(d => d.AliciId == userId && d.Durum == "beklemede");
-
-            // 2. Okunmamış Mesaj Sayısı (Basit mantık: Henüz detaylı 'okundu' tablomuz yoksa şimdilik 0 dönebiliriz 
-            // veya son gelen mesajları sayabiliriz. Şimdilik sadece Davet odaklı yapalım, sistemi yormayalım)
-
-            // Eğer mesaj okundu bilgisini tutmuyorsan şimdilik 0 dönelim, ileride geliştiririz.
+            
             int mesajSayisi = 0;
 
             return Ok(new { DavetSayisi = davetSayisi, MesajSayisi = mesajSayisi });

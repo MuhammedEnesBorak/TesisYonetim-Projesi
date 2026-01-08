@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "/sO98518pMifK1eshdcKwDK6Ufn2SAmdD9FHqyoKdZA=",
+  "Hash": "gMfYmNq8Ye/BjV3mRRoYC3ZfHfvLqQC1kBnnhTVby/E=",
   "Source": "HaliSahaMVC",
   "BasePath": "_content/HaliSahaMVC",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "HaliSahaMVC\\wwwroot",
       "Source": "HaliSahaMVC",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "HaliSahaMVC#[.{fingerprint}]?.styles.css",
       "AssetKind": "All",
@@ -35,13 +35,13 @@
       "Integrity": "PAQu/KEMgdhWB6np1A4qiHv4DpDq4tBOxgLeZuBDVj0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css"
+      "OriginalItemSpec": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "HaliSahaMVC#[.{fingerprint}]!.bundle.scp.css",
       "AssetKind": "All",
@@ -56,13 +56,13 @@
       "Integrity": "PAQu/KEMgdhWB6np1A4qiHv4DpDq4tBOxgLeZuBDVj0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css"
+      "OriginalItemSpec": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\css\\site.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\css\\site.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "css/site#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -80,10 +80,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\favicon.ico",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\favicon.ico",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "favicon#[.{fingerprint}]?.ico",
       "AssetKind": "All",
@@ -101,10 +101,10 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "images/antrenman#[.{fingerprint}]?.jpeg",
       "AssetKind": "All",
@@ -122,10 +122,10 @@
       "OriginalItemSpec": "wwwroot\\images\\antrenman.jpeg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "images/indir#[.{fingerprint}]?.jpeg",
       "AssetKind": "All",
@@ -143,10 +143,10 @@
       "OriginalItemSpec": "wwwroot\\images\\indir.jpeg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "images/saha#[.{fingerprint}]?.jpeg",
       "AssetKind": "All",
@@ -164,10 +164,10 @@
       "OriginalItemSpec": "wwwroot\\images\\saha.jpeg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "img/profil/profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -185,10 +185,10 @@
       "OriginalItemSpec": "wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "img/profil/profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -206,10 +206,10 @@
       "OriginalItemSpec": "wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "img/profil/profil_12_8b69c299-836f-4ae9-bc30-74140213aed3#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -227,10 +227,10 @@
       "OriginalItemSpec": "wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "img/profil/profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -248,10 +248,10 @@
       "OriginalItemSpec": "wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "img/profil/profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -269,10 +269,10 @@
       "OriginalItemSpec": "wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\js\\site.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\js\\site.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "js/site#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -290,10 +290,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -311,10 +311,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -332,10 +332,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -353,10 +353,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -374,10 +374,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -395,10 +395,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -416,10 +416,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -437,10 +437,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -458,10 +458,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -479,10 +479,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -500,10 +500,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -521,10 +521,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -542,10 +542,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -563,10 +563,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -584,10 +584,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -605,10 +605,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -626,10 +626,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -647,10 +647,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -668,10 +668,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -689,10 +689,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -710,10 +710,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -731,10 +731,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -752,10 +752,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -773,10 +773,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -794,10 +794,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -815,10 +815,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -836,10 +836,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -857,10 +857,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -878,10 +878,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -899,10 +899,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -920,10 +920,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min#[.{fingerprint}]?.css",
       "AssetKind": "All",
@@ -941,10 +941,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -962,10 +962,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -983,10 +983,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1004,10 +1004,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1025,10 +1025,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1046,10 +1046,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1067,10 +1067,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1088,10 +1088,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1109,10 +1109,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1130,10 +1130,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1151,10 +1151,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1172,10 +1172,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1193,10 +1193,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1214,10 +1214,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/bootstrap/LICENSE#[.{fingerprint}]?",
       "AssetKind": "All",
@@ -1235,10 +1235,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery/dist/jquery#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1256,10 +1256,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1277,10 +1277,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery/dist/jquery.min#[.{fingerprint}]?.map",
       "AssetKind": "All",
@@ -1298,10 +1298,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery/LICENSE#[.{fingerprint}]?.txt",
       "AssetKind": "All",
@@ -1319,10 +1319,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation/dist/additional-methods#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1340,10 +1340,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1361,10 +1361,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1382,10 +1382,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1403,10 +1403,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation/LICENSE#[.{fingerprint}]?.md",
       "AssetKind": "All",
@@ -1424,10 +1424,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1445,10 +1445,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min#[.{fingerprint}]?.js",
       "AssetKind": "All",
@@ -1466,10 +1466,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "HaliSahaMVC",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\",
       "BasePath": "_content/HaliSahaMVC",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE#[.{fingerprint}]?.txt",
       "AssetKind": "All",
@@ -1490,7 +1490,7 @@
   "Endpoints": [
     {
       "Route": "css/site.c2tiyv64ts.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\css\\site.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1535,7 +1535,7 @@
     },
     {
       "Route": "css/site.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\css\\site.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1572,7 +1572,7 @@
     },
     {
       "Route": "favicon.61n19gt1b8.ico",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\favicon.ico",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\favicon.ico",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1617,7 +1617,7 @@
     },
     {
       "Route": "favicon.ico",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\favicon.ico",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\favicon.ico",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1654,7 +1654,7 @@
     },
     {
       "Route": "HaliSahaMVC.bundle.scp.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1691,7 +1691,7 @@
     },
     {
       "Route": "HaliSahaMVC.cwj62ypzth.bundle.scp.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\HaliSahaMVC.bundle.scp.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1736,7 +1736,7 @@
     },
     {
       "Route": "HaliSahaMVC.cwj62ypzth.styles.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1781,7 +1781,7 @@
     },
     {
       "Route": "HaliSahaMVC.styles.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\obj\\Debug\\net8.0\\scopedcss\\bundle\\HaliSahaMVC.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1818,7 +1818,7 @@
     },
     {
       "Route": "images/antrenman.3de11q4ge4.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1863,7 +1863,7 @@
     },
     {
       "Route": "images/antrenman.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\antrenman.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1900,7 +1900,7 @@
     },
     {
       "Route": "images/indir.elcr7k93nq.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1945,7 +1945,7 @@
     },
     {
       "Route": "images/indir.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\indir.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1982,7 +1982,7 @@
     },
     {
       "Route": "images/saha.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2019,7 +2019,7 @@
     },
     {
       "Route": "images/saha.whc1pkv35y.jpeg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\images\\saha.jpeg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2064,7 +2064,7 @@
     },
     {
       "Route": "img/profil/profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.hrq7ac1jyo.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2109,7 +2109,7 @@
     },
     {
       "Route": "img/profil/profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_120d5323-a025-4f31-8ab3-69245bc91f0f.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2146,7 +2146,7 @@
     },
     {
       "Route": "img/profil/profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.hrq7ac1jyo.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2191,7 +2191,7 @@
     },
     {
       "Route": "img/profil/profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_7c77819e-c8f9-4fc2-b455-28ca5f4bf21d.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2228,7 +2228,7 @@
     },
     {
       "Route": "img/profil/profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.hrq7ac1jyo.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2273,7 +2273,7 @@
     },
     {
       "Route": "img/profil/profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_8b69c299-836f-4ae9-bc30-74140213aed3.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2310,7 +2310,7 @@
     },
     {
       "Route": "img/profil/profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.hrq7ac1jyo.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2355,7 +2355,7 @@
     },
     {
       "Route": "img/profil/profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_12_9f6358f6-7ce4-483a-b88d-674058750ea3.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2392,7 +2392,7 @@
     },
     {
       "Route": "img/profil/profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2429,7 +2429,7 @@
     },
     {
       "Route": "img/profil/profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.kbh92oqquz.jpg",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\img\\profil\\profil_3_e85301db-841a-495d-a7b2-f7e9579fbdcd.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2474,7 +2474,7 @@
     },
     {
       "Route": "js/site.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\js\\site.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\js\\site.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2511,7 +2511,7 @@
     },
     {
       "Route": "js/site.xtxxf3hu2r.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\js\\site.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\js\\site.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2556,7 +2556,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2593,7 +2593,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.css.73kdqttayv.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2638,7 +2638,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2675,7 +2675,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.bpk8xqwxhs.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2720,7 +2720,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2757,7 +2757,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css.8inm30yfxf.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2802,7 +2802,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2839,7 +2839,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.mpyigms19s.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2884,7 +2884,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2921,7 +2921,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.css.4gxs3k148c.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2966,7 +2966,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3003,7 +3003,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.min.9b9oa1qrmt.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3048,7 +3048,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3085,7 +3085,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.fctod5rc9n.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3130,7 +3130,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3167,7 +3167,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap.rtl.ve6x09088i.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3212,7 +3212,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.agp80tu62r.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3257,7 +3257,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3294,7 +3294,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3331,7 +3331,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.css.st1cbwfwo5.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3376,7 +3376,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3413,7 +3413,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.css.5vj65cig9w.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3458,7 +3458,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3495,7 +3495,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.unj9p35syc.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3540,7 +3540,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3577,7 +3577,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.2q4vfeazbq.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3622,7 +3622,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3659,7 +3659,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3696,7 +3696,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3733,7 +3733,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.o371a8zbv2.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3778,7 +3778,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.n1oizzvkh6.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3823,7 +3823,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.rtl.q2ku51ktnl.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3868,7 +3868,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.7na4sro3qu.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3913,7 +3913,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3950,7 +3950,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.css.jeal3x0ldm.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3995,7 +3995,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4032,7 +4032,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4069,7 +4069,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4106,7 +4106,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.okkk44j0xs.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4151,7 +4151,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.f8imaxxbri.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4196,7 +4196,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.0wve5yxp74.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4241,7 +4241,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4278,7 +4278,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.cwzlr5n8x4.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4323,7 +4323,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4360,7 +4360,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4397,7 +4397,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4434,7 +4434,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.wmug9u23qg.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4479,7 +4479,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.npxfuf8dg6.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4524,7 +4524,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4561,7 +4561,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.css.j75batdsum.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4606,7 +4606,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4643,7 +4643,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.min.16095smhkz.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4688,7 +4688,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4725,7 +4725,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4762,7 +4762,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.vy0bq9ydhf.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4807,7 +4807,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.b4skse8du6.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4852,7 +4852,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4889,7 +4889,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.ab1c3rmv7g.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4934,7 +4934,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4971,7 +4971,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5008,7 +5008,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.56d2bn4wt9.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5053,7 +5053,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5090,7 +5090,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.u3xrusw2ol.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5135,7 +5135,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/css/bootstrap-utilities.tey0rigmnh.css",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5180,7 +5180,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5217,7 +5217,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.js.kbynt5jhd9.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5262,7 +5262,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5299,7 +5299,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.l2av4jpuoj.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5344,7 +5344,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.25iw1kog22.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5389,7 +5389,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5426,7 +5426,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.c2nslu3uf3.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5471,7 +5471,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5508,7 +5508,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5545,7 +5545,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.js.2lgwfvgpvi.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5590,7 +5590,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5627,7 +5627,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.m39kt2b5c9.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5672,7 +5672,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5709,7 +5709,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5746,7 +5746,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.min.js.wsezl0heh6.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5791,7 +5791,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.esm.min.um2aeqy4ik.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5836,7 +5836,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5873,7 +5873,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.js.6ukhryfubh.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5918,7 +5918,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5955,7 +5955,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -5992,7 +5992,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.min.js.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6029,7 +6029,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.min.js.u33ctipx7g.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6074,7 +6074,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.min.zwph15dxgs.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6119,7 +6119,7 @@
     },
     {
       "Route": "lib/bootstrap/dist/js/bootstrap.o4kw7cc6tf.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6164,7 +6164,7 @@
     },
     {
       "Route": "lib/bootstrap/LICENSE",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6201,7 +6201,7 @@
     },
     {
       "Route": "lib/bootstrap/LICENSE.81b7ukuj9c",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6246,7 +6246,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.fwhahm2icz.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6291,7 +6291,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6328,7 +6328,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.5pze98is44.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6373,7 +6373,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.dd6z7egasc.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6418,7 +6418,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6455,7 +6455,7 @@
     },
     {
       "Route": "lib/jquery/dist/jquery.min.map",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6492,7 +6492,7 @@
     },
     {
       "Route": "lib/jquery/LICENSE.mlv21k5csn.txt",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6537,7 +6537,7 @@
     },
     {
       "Route": "lib/jquery/LICENSE.txt",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6574,7 +6574,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/additional-methods.ay5nd8zt9x.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6619,7 +6619,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/additional-methods.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6656,7 +6656,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/additional-methods.min.9oaff4kq20.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6701,7 +6701,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/additional-methods.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6738,7 +6738,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6775,7 +6775,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.b7iojwaux1.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6820,7 +6820,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6857,7 +6857,7 @@
     },
     {
       "Route": "lib/jquery-validation/dist/jquery.validate.pzqfkb6aqo.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6902,7 +6902,7 @@
     },
     {
       "Route": "lib/jquery-validation/LICENSE.md",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6939,7 +6939,7 @@
     },
     {
       "Route": "lib/jquery-validation/LICENSE.x0q3zqp4vz.md",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -6984,7 +6984,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.47otxtyo56.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7029,7 +7029,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7066,7 +7066,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.4v8eqarkd7.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7111,7 +7111,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7148,7 +7148,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/LICENSE.356vix0kms.txt",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -7193,7 +7193,7 @@
     },
     {
       "Route": "lib/jquery-validation-unobtrusive/LICENSE.txt",
-      "AssetFile": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "AssetFile": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\HaliSahaMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
         {

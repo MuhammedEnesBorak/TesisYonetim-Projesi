@@ -29,11 +29,11 @@ namespace HaliSahaApi.Controllers
 
             if (alici.kullanıcı_id == model.GonderenId) return BadRequest("Kendinize davet gönderemezsiniz.");
 
-            // Zaten kadroda mı?
+            // Zaten kadroda mı
             bool zatenKadroda = await _context.MacOyunculari.AnyAsync(m => m.RezervasyonId == model.RezervasyonId && m.KullaniciId == alici.kullanıcı_id);
             if (zatenKadroda) return BadRequest("Bu oyuncu zaten kadroda.");
 
-            // Zaten davet edilmiş mi?
+            // Zaten davet edilmiş mi
             bool davetVar = await _context.Davetler.AnyAsync(d =>
                 d.RezervasyonId == model.RezervasyonId &&
                 d.AliciId == alici.kullanıcı_id &&
@@ -56,7 +56,7 @@ namespace HaliSahaApi.Controllers
             return Ok("Davet gönderildi.");
         }
 
-        // 2. GELEN DAVETLER (GÜNCELLENDİ: İptal edilen maçlar gizlendi)
+        // 2. GELEN DAVETLER
         [HttpGet("gelen/{userId}")]
         public async Task<IActionResult> GetGelenDavetler(int userId)
         {
@@ -65,7 +65,7 @@ namespace HaliSahaApi.Controllers
                 .Include(d => d.Rezervasyon).ThenInclude(r => r.Saha)
                 .Where(d => d.AliciId == userId
                             && d.Durum == "Bekliyor"
-                            && d.Rezervasyon.durum != "iptal") // *** FİLTRE BURADA ***
+                            && d.Rezervasyon.durum != "iptal") 
                 .OrderByDescending(d => d.GonderimTarihi)
                 .Select(d => new DavetListesiDto
                 {
@@ -81,7 +81,7 @@ namespace HaliSahaApi.Controllers
             return Ok(davetler);
         }
 
-        // 3. BEKLEYEN DAVETLER (Maç Sahibi İçin)
+        // 3. BEKLEYEN DAVETLER
         [HttpGet("bekleyen/{rezervasyonId}")]
         public async Task<IActionResult> GetBekleyenDavetler(int rezervasyonId)
         {
@@ -100,7 +100,7 @@ namespace HaliSahaApi.Controllers
             return Ok(davetler);
         }
 
-        // *** 4. YENİ: BEKLEYEN DAVET SAYISI (Bildirim Badge İçin) ***
+        // 4. BEKLEYEN DAVET SAYISI
         [HttpGet("sayi/{userId}")]
         public async Task<IActionResult> GetBekleyenSayisi(int userId)
         {

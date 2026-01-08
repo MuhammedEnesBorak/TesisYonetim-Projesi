@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\HaliSahaApi.csproj": {}
+    "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\HaliSahaApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\HaliSahaApi.csproj": {
+    "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\HaliSahaApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\HaliSahaApi.csproj",
+        "projectUniqueName": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\HaliSahaApi.csproj",
         "projectName": "HaliSahaApi",
-        "projectPath": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\HaliSahaApi.csproj",
+        "projectPath": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\HaliSahaApi.csproj",
         "packagesPath": "C:\\Users\\MUHAMMED\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\obj\\",
+        "outputPath": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

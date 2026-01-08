@@ -25,7 +25,7 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // 1. YENİ REZERVASYON (MÜŞTERİ)
+        // 1. YENİ REZERVASYON
         [HttpPost]
         public async Task<ActionResult<Rezervasyonlar>> PostRezervasyon(RezervasyonCreateModel model)
         {
@@ -51,7 +51,7 @@ namespace HaliSahaApi.Controllers
             // Rezervasyonu Oluştur
             var yeniRezervasyon = new Rezervasyonlar
             {
-                // DÜZELTME: Eğer model.kullanıcı_id null gelebiliyorsa, değerini al veya 0 ata.
+                
                 kullanıcı_id = model.kullanıcı_id ?? 0,
                 saha_id = model.saha_id,
                 tarih = model.tarih,
@@ -63,7 +63,7 @@ namespace HaliSahaApi.Controllers
             };
 
             _context.Rezervasyonlar.Add(yeniRezervasyon);
-            await _context.SaveChangesAsync(); // Önce kaydet ki ID oluşsun
+            await _context.SaveChangesAsync();
 
             // *** YENİ: REZERVASYON SAHİBİNİ OTOMATİK OLARAK HAVUZA EKLE ***
             // Sadece kullanıcı ID varsa ekle (Misafir girişi değilse)
@@ -73,7 +73,6 @@ namespace HaliSahaApi.Controllers
                 {
                     RezervasyonId = yeniRezervasyon.rez_id,
 
-                    // *** HATA DÜZELTME: (int) cast işlemi eklendi ***
                     KullaniciId = (int)model.kullanıcı_id,
 
                     Takim = "H" // Havuz
@@ -81,12 +80,11 @@ namespace HaliSahaApi.Controllers
                 _context.MacOyunculari.Add(kurucuOyuncu);
                 await _context.SaveChangesAsync();
             }
-            // *************************************************************
 
             return CreatedAtAction(nameof(GetRezervasyon), new { id = yeniRezervasyon.rez_id }, yeniRezervasyon);
         }
 
-        // 2. MANUEL REZERVASYON (SAHA SAHİBİ)
+        // 2. MANUEL REZERVASYON
         [HttpPost("manuel")]
         public async Task<ActionResult<Rezervasyonlar>> PostManuelRezervasyon(RezervasyonCreateModel model)
         {
@@ -110,7 +108,7 @@ namespace HaliSahaApi.Controllers
 
             var yeniRezervasyon = new Rezervasyonlar
             {
-                kullanıcı_id = model.kullanıcı_id ?? 0, // Null kontrolü
+                kullanıcı_id = model.kullanıcı_id ?? 0,
                 saha_id = model.saha_id,
                 tarih = model.tarih,
                 baslangic_saat = model.baslangic_saat,
@@ -123,14 +121,12 @@ namespace HaliSahaApi.Controllers
             _context.Rezervasyonlar.Add(yeniRezervasyon);
             await _context.SaveChangesAsync();
 
-            // *** YENİ: EĞER SİSTEME KAYITLI BİRİYSE ONU DA EKLE ***
             if (model.kullanıcı_id != null && model.kullanıcı_id > 0)
             {
                 var kurucuOyuncu = new MacOyuncusu
                 {
                     RezervasyonId = yeniRezervasyon.rez_id,
 
-                    // *** HATA DÜZELTME: (int) cast işlemi eklendi ***
                     KullaniciId = (int)model.kullanıcı_id,
 
                     Takim = "H"
@@ -174,7 +170,7 @@ namespace HaliSahaApi.Controllers
                 .Select(m => m.Rezervasyon)
                 .ToListAsync();
 
-            // C. Birleştir
+            // C. Birleştirme
             var tumRezervasyonlar = kendiRezervasyonlari
                 .Concat(kadrosundaOlduguRezervasyonlar)
                 .GroupBy(r => r.rez_id)

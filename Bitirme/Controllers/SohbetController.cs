@@ -53,7 +53,7 @@ namespace HaliSahaApi.Controllers
                     TarihSaat = m.Tarih.ToString("HH:mm"),
                     BenimMesajimMi = (m.GonderenId == userId),
 
-                    // ÖNEMLİ: Profil resmini buradan çekiyoruz
+                    
                     ProfilResmi = m.Gonderen.profil_resmi
                 })
                 .ToListAsync();

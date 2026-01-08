@@ -6,7 +6,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using HaliSahaApi.Data;
-using HaliSahaApi.Models; // Model: Kullanıcılar
+using HaliSahaApi.Models; 
 
 namespace HaliSahaApi.Controllers
 {
@@ -88,7 +88,7 @@ namespace HaliSahaApi.Controllers
             return CreatedAtAction("GetKullanıcı", new { id = kullanıcı.kullanıcı_id }, kullanıcı);
         }
 
-        // *** EKSİK OLAN LOGIN METODU ***
+        // EKSİK OLAN LOGIN METODU
         [HttpPost("login")]
         public async Task<IActionResult> Login([FromBody] LoginDto loginDto)
         {
@@ -103,7 +103,7 @@ namespace HaliSahaApi.Controllers
             return Ok(user);
         }
 
-        // *** EKSİK OLAN REGISTER METODU ***
+        // EKSİK OLAN REGISTER METODU
         [HttpPost("register")]
         public async Task<IActionResult> Register([FromBody] RegisterDto registerDto)
         {
@@ -118,8 +118,8 @@ namespace HaliSahaApi.Controllers
                 email = registerDto.Email,
                 sifre = registerDto.Sifre,
                 telefon = registerDto.Telefon,
-                rol = "musteri", // Varsayılan rol
-                yetenek_puani = 50, // Başlangıç puanı
+                rol = "musteri", 
+                yetenek_puani = 50, 
                 OrtalamaPuan = 0,
                 OySayisi = 0
             };
@@ -139,7 +139,7 @@ namespace HaliSahaApi.Controllers
         }
     }
 
-    // --- DTO SINIFLARI (Dosyanın sonuna ekleyin) ---
+    // DTO SINIFLARI
     public class LoginDto
     {
         public string Email { get; set; }

@@ -14,7 +14,7 @@ namespace HaliSahaApi.Controllers
     {
         public int RezervasyonId { get; set; }
         public string OyuncuEmail { get; set; }
-        public string Takim { get; set; } = "H"; // Varsayılan Havuz
+        public string Takim { get; set; } = "H"; // Varsayılan = Havuz
     }
 
     public class KadroListesiDto
@@ -99,7 +99,7 @@ namespace HaliSahaApi.Controllers
             return NoContent();
         }
 
-        // *** 4. YENİ: OTOMATİK TAKIM DENGELEME (ALGORİTMA) ***
+        // 4. OTOMATİK TAKIM DENGELEME (ALGORİTMA)
         [HttpPost("dengele/{rezervasyonId}")]
         public async Task<IActionResult> TakimlariDengele(int rezervasyonId)
         {

@@ -9,133 +9,133 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = HaliSahaMVC
 build_property.RootNamespace = HaliSahaMVC
-build_property.ProjectDir = C:\Users\MUHAMMED\source\repos\Bitirme\HaliSahaMVC\
+build_property.ProjectDir = C:\Users\MUHAMMED\Documents\GitHub\HaliSaha-Projesi\HaliSahaMVC\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\MUHAMMED\source\repos\Bitirme\HaliSahaMVC
+build_property.MSBuildProjectDirectory = C:\Users\MUHAMMED\Documents\GitHub\HaliSaha-Projesi\HaliSahaMVC
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Account/ChangePassword.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Account/ChangePassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Account/Login.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Account/Register.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Admin/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Admin/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Admin/Kullanicilar.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Admin/Kullanicilar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cS3VsbGFuaWNpbGFyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Admin/Sahalar.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Admin/Sahalar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cU2FoYWxhci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Davet/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Davet/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGF2ZXRcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Home/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Home/Privacy.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Mesaj/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Mesaj/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzYWpcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Profil/Detay.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Profil/Detay.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZmlsXERldGF5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Profil/Duzenle.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Profil/Duzenle.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZmlsXER1emVubGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Profil/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Profil/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZmlsXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Rezervasyon/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Rezervasyon/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmV6ZXJ2YXN5b25cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Rezervasyon/MacKadrosu.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Rezervasyon/MacKadrosu.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmV6ZXJ2YXN5b25cTWFjS2Fkcm9zdS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Rezervasyon/Puanla.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Rezervasyon/Puanla.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmV6ZXJ2YXN5b25cUHVhbmxhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Rezervasyon/Yeni.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Rezervasyon/Yeni.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmV6ZXJ2YXN5b25cWWVuaS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Sahalar/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Sahalar/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYWxhclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/Index.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/ManuelRezervasyonEkle.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/ManuelRezervasyonEkle.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxNYW51ZWxSZXplcnZhc3lvbkVrbGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/RezervasyonYonetimi.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/RezervasyonYonetimi.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxSZXplcnZhc3lvbllvbmV0aW1pLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/SahaDuzenle.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/SahaDuzenle.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxTYWhhRHV6ZW5sZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/Sahalarim.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/Sahalarim.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxTYWhhbGFyaW0uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/SahaSahibi/YeniSahaEkle.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/SahaSahibi/YeniSahaEkle.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FoYVNhaGliaVxZZW5pU2FoYUVrbGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Shared/Error.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Shared/_KullaniciListesiPartial.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Shared/_KullaniciListesiPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9LdWxsYW5pY2lMaXN0ZXNpUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/_ViewImports.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/_ViewStart.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/MUHAMMED/source/repos/Bitirme/HaliSahaMVC/Views/Shared/_Layout.cshtml]
+[C:/Users/MUHAMMED/Documents/GitHub/HaliSaha-Projesi/HaliSahaMVC/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-2h1smuh5ep

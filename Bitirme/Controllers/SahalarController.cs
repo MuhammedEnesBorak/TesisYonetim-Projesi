@@ -19,12 +19,11 @@ namespace HaliSahaApi.Controllers
             _context = context;
         }
 
-        // TÜM SAHALARI LİSTELE (Admin ve Müşteri İçin)
+        // TÜM SAHALARI LİSTELE 
         [HttpGet]
         public async Task<IActionResult> GetSahalar(string? konum, string? siralama, string? arama)
         {
-            // *** DÜZELTME: .Include(s => s.Kullanıcı) EKLENDİ ***
-            // Bu sayede Admin panelinde "Sahibi: Ahmet Yılmaz" şeklinde görebileceğiz.
+           
             var query = _context.Sahalar.Include(s => s.Kullanıcı).AsQueryable();
 
             if (!string.IsNullOrEmpty(konum)) { query = query.Where(s => s.konum == konum); }
@@ -88,7 +87,7 @@ namespace HaliSahaApi.Controllers
             return NoContent();
         }
 
-        // *** GÜNCELLENEN METOT: SAHA SİLME (OTOMATİK ROL DÜŞÜRME EKLENDİ) ***
+        // SAHA SİLME
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteSaha(int id)
         {
@@ -99,7 +98,7 @@ namespace HaliSahaApi.Controllers
                 return NotFound("Silinecek saha bulunamadı.");
             }
 
-            // Sahibin ID'sini sakla (Silmeden önce almalıyız)
+            // Sahibin ID'sini sakla
             int sahaSahibiId = saha.kullanıcı_id;
 
             // 2. Önce ilişkili rezervasyonları sil
@@ -108,9 +107,9 @@ namespace HaliSahaApi.Controllers
 
             // 3. Sahayı sil
             _context.Sahalar.Remove(saha);
-            await _context.SaveChangesAsync(); // Silme işlemini onayla
+            await _context.SaveChangesAsync(); 
 
-            // 4. *** YENİ: OTOMATİK ROL KONTROLÜ ***
+            // 4. OTOMATİK ROL KONTROLÜ
             // Kullanıcının veritabanında kalan başka sahası var mı?
             bool baskaSahasiVarMi = await _context.Sahalar.AnyAsync(s => s.kullanıcı_id == sahaSahibiId);
 
@@ -125,7 +124,7 @@ namespace HaliSahaApi.Controllers
                 {
                     kullanici.rol = "musteri";
                     _context.Entry(kullanici).State = EntityState.Modified;
-                    await _context.SaveChangesAsync(); // Rol değişikliğini kaydet
+                    await _context.SaveChangesAsync(); 
                 }
             }
 

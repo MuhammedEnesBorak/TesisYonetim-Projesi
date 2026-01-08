@@ -61,7 +61,7 @@ namespace HaliSahaApi.Controllers
             return Ok(mesajlar);
         }
 
-        // 3. MESAJ KUTUSU (SOL MENÜ) - GÜNCELLENDİ
+        // 3. MESAJ KUTUSU 
         [HttpGet("kutusu/{userId}")]
         public async Task<IActionResult> GetMesajKutusu(int userId)
         {
@@ -77,7 +77,6 @@ namespace HaliSahaApi.Controllers
                     KullaniciId = k.kullanıcı_id,
                     AdSoyad = k.ad_soyad,
                     Rol = k.rol,
-                    // RESMİ BURADA EŞLEŞTİRİYORUZ:
                     ProfilResmi = k.profil_resmi
                 })
                 .ToListAsync();
@@ -85,14 +84,14 @@ namespace HaliSahaApi.Controllers
             return Ok(kisiler);
         }
 
-        // 4. KULLANICI ARA (Admin HARİÇ Herkesi Getirir)
+        // 4. KULLANICI ARA
         [HttpGet("ara")]
         public async Task<IActionResult> KullaniciAra(string term)
         {
             if (string.IsNullOrEmpty(term)) return Ok(new List<object>());
 
             var kullanicilar = await _context.Kullanıcılar
-                // İsim veya E-posta içinde arama yapar VE Rolü Admin olmayanları getirir
+              
                 .Where(x => (x.ad_soyad.Contains(term) || x.email.Contains(term)) && x.rol != "Admin")
                 .Select(x => new
                 {

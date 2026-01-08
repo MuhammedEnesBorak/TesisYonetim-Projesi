@@ -36,7 +36,7 @@ namespace HaliSahaApi.Controllers
             // 2. KURAL: Puan aralığı
             if (model.Puan < 1 || model.Puan > 10) return BadRequest("Puan 1-10 arasında olmalıdır.");
 
-            // 3. KURAL: TAKIM KONTROLÜ (YENİ)
+            // 3. KURAL: TAKIM KONTROLÜ
             // Oy veren ve oy alanın takım bilgilerini çekiyoruz
             var oyVerenKayit = await _context.MacOyunculari
                 .FirstOrDefaultAsync(m => m.RezervasyonId == model.RezervasyonId && m.KullaniciId == model.OyVerenId);
@@ -49,7 +49,7 @@ namespace HaliSahaApi.Controllers
                 return BadRequest("Oyuncular bu maçta bulunamadı.");
             }
 
-            // *** CAN ALICI NOKTA: TAKIMLAR AYNI MI? ***
+            // TAKIMLAR AYNI MI?
             if (oyVerenKayit.Takim != oyAlanKayit.Takim)
             {
                 return BadRequest("Sadece kendi takımınızdaki arkadaşlara puan verebilirsiniz.");

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "TojOFow/7rQ=",
+  "dgSpecHash": "D89O4yj7mRE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MUHAMMED\\source\\repos\\Bitirme\\Bitirme\\HaliSahaApi.csproj",
+  "projectFilePath": "C:\\Users\\MUHAMMED\\Documents\\GitHub\\HaliSaha-Projesi\\Bitirme\\HaliSahaApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MUHAMMED\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\MUHAMMED\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

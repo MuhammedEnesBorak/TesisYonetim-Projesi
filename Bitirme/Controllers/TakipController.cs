@@ -103,7 +103,7 @@ namespace HaliSahaApi.Controllers
             return Ok(ettiklerim);
         }
 
-        // 6. TAKİPÇİ SAYISI (YENİ EKLENEN)
+        // 6. TAKİPÇİ SAYISI
         [HttpGet("sayi/{userId}")]
         public async Task<IActionResult> GetTakipciSayisi(int userId)
         {
